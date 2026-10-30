@@ -1,0 +1,988 @@
+<html><head>
+<link rel="stylesheet" type="text/css" href="http://jsxgraph.uni-bayreuth.de/distrib/jsxgraph.css" />
+<link rel="stylesheet" type="text/css" href="http://imagine.enpc.fr/~moulonp/style.css" /><script type="text/javascript" src="http://cdnjs.cloudflare.com/ajax/libs/jsxgraph/0.93/jsxgraphcore.js"></script>
+<title>[log] Sequential SfM reconstruction</title>
+</head>
+<h1>[log] Sequential SfM reconstruction</h1>
+<hr>Dataset info:Views count: 471<br><h3>Essential Matrix.</h3>
+
+<b>Robust Essential matrix:</b><br>-> View I:<br>id: 706229113<br>image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0433.JPG<br>-> View J:<br>id: 1944076780<br>image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0428.JPG<br><br>- Threshold: 4.27549<br>- Resection status: OK<br>- # points used for robust Essential matrix estimation: 3281<br>- # points validated by robust estimation: 2978<br>- % points validated: 0.90765<br><h3>Initial triangulation - Residual of the robust estimation.<br>Thresholded at: 4.27549</h3>
+<h3>Histogram of residuals</h3>
+
+<div id="InitialPairTriangulationKeptInfo" class="jxgbox" style="width:600px; height:300px;"></div>
+<script type="text/javascript">
+var board = JXG.JSXGraph.initBoard('InitialPairTriangulationKeptInfo', {boundingbox: [-10, 10, 10, -10], axis:true,showCopyright:false});
+board.suspendUpdate();
+var data0= [0.00000,0.20690,0.41379,0.62069,0.82759,1.03448,1.24138,1.44828,1.65517,1.86207,2.06897,2.27586,2.48276,2.68966,2.89655,3.10345,3.31034,3.51724,3.72414,3.93103,4.13793,4.34483,4.55172,4.75862,4.96552,5.17241,5.37931,5.58621,5.79310,6.00000,];
+var data1= [2176.00000,1528.00000,888.00000,531.00000,308.00000,162.00000,121.00000,64.00000,33.00000,35.00000,24.00000,16.00000,16.00000,10.00000,10.00000,12.00000,4.00000,2.00000,2.00000,3.00000,3.00000,1.00000,2.00000,1.00000,2.00000,1.00000,1.00000,0.00000,0.00000,0.00000,];
+board.createElement('chart', [ data0,data1], {chartStyle:'line,point',labels:[ data0,data1],strokeColor:'#0000ff',highlightStrokeColor:'#0000ff'});
+var p2 = board.create('point',[4.27549,0.00000], {fixed:true});
+var p3 = board.create('point',[4.27549,2176.00000], {fixed:true});
+var li = board.create('line',[p2,p3], {strokeColor:'00ff00',strokeWidth:2});
+board.unsuspendUpdate();
+board.setBoundingBox([-1.20000,2611.20000,7.20000,-435.20000]);
+</script>
+<hr><h4>Robust resection of view 912975637: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0432.JPG<br>- Threshold (error max): 3.00264<br>- Resection status: OK<br>- # points used for Resection: 2387<br>- # points validated by robust estimation: 2284<br>- % points validated: 0.95685<br><h4>Robust resection of view 8642864: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0431.JPG<br>- Threshold (error max): 2.24116<br>- Resection status: OK<br>- # points used for Resection: 5028<br>- # points validated by robust estimation: 4660<br>- % points validated: 0.92681<br><h4>Robust resection of view 1183594748: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0434.JPG<br>- Threshold (error max): 2.83781<br>- Resection status: OK<br>- # points used for Resection: 5322<br>- # points validated by robust estimation: 4980<br>- % points validated: 0.935738<br><h4>Robust resection of view 542491369: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0435.JPG<br>- Threshold (error max): 2.56419<br>- Resection status: OK<br>- # points used for Resection: 6256<br>- # points validated by robust estimation: 5859<br>- % points validated: 0.936541<br><h4>Robust resection of view 1883968459: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0436.JPG<br>- Threshold (error max): 3.13204<br>- Resection status: OK<br>- # points used for Resection: 6430<br>- # points validated by robust estimation: 6023<br>- % points validated: 0.936703<br><h4>Robust resection of view 315491175: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0437.JPG<br>- Threshold (error max): 2.64182<br>- Resection status: OK<br>- # points used for Resection: 6894<br>- # points validated by robust estimation: 6471<br>- % points validated: 0.938642<br><h4>Robust resection of view 1151189590: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0438.JPG<br>- Threshold (error max): 2.5139<br>- Resection status: OK<br>- # points used for Resection: 7207<br>- # points validated by robust estimation: 6803<br>- % points validated: 0.943943<br><h4>Robust resection of view 395103567: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0430.JPG<br>- Threshold (error max): 2.74942<br>- Resection status: OK<br>- # points used for Resection: 5844<br>- # points validated by robust estimation: 5456<br>- % points validated: 0.933607<br><h4>Robust resection of view 1392475636: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0429.JPG<br>- Threshold (error max): 2.57608<br>- Resection status: OK<br>- # points used for Resection: 5355<br>- # points validated by robust estimation: 5030<br>- % points validated: 0.939309<br><h4>Robust resection of view 1509921769: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0439.JPG<br>- Threshold (error max): 3.1794<br>- Resection status: OK<br>- # points used for Resection: 6131<br>- # points validated by robust estimation: 5728<br>- % points validated: 0.934268<br><h4>Robust resection of view 547511539: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0440.JPG<br>- Threshold (error max): 2.82509<br>- Resection status: OK<br>- # points used for Resection: 6022<br>- # points validated by robust estimation: 5613<br>- % points validated: 0.932082<br><h4>Robust resection of view 1156754626: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0441.JPG<br>- Threshold (error max): 3.31599<br>- Resection status: OK<br>- # points used for Resection: 4777<br>- # points validated by robust estimation: 4497<br>- % points validated: 0.941386<br><h4>Robust resection of view 1148851970: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0427.JPG<br>- Threshold (error max): 2.90583<br>- Resection status: OK<br>- # points used for Resection: 3559<br>- # points validated by robust estimation: 3340<br>- % points validated: 0.938466<br><h4>Robust resection of view 258037099: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0442.JPG<br>- Threshold (error max): 2.89693<br>- Resection status: OK<br>- # points used for Resection: 4551<br>- # points validated by robust estimation: 4300<br>- % points validated: 0.944847<br><h4>Robust resection of view 2062468962: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0443.JPG<br>- Threshold (error max): 2.41206<br>- Resection status: OK<br>- # points used for Resection: 6369<br>- # points validated by robust estimation: 6025<br>- % points validated: 0.945988<br><h4>Robust resection of view 1961663358: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0444.JPG<br>- Threshold (error max): 2.63489<br>- Resection status: OK<br>- # points used for Resection: 4936<br>- # points validated by robust estimation: 4639<br>- % points validated: 0.93983<br><h4>Robust resection of view 754163686: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0445.JPG<br>- Threshold (error max): 2.73833<br>- Resection status: OK<br>- # points used for Resection: 5135<br>- # points validated by robust estimation: 4870<br>- % points validated: 0.948393<br><h4>Robust resection of view 1549879953: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0446.JPG<br>- Threshold (error max): 2.44845<br>- Resection status: OK<br>- # points used for Resection: 6034<br>- # points validated by robust estimation: 5703<br>- % points validated: 0.945144<br><h4>Robust resection of view 1192881119: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0447.JPG<br>- Threshold (error max): 2.46928<br>- Resection status: OK<br>- # points used for Resection: 6530<br>- # points validated by robust estimation: 6183<br>- % points validated: 0.946861<br><h4>Robust resection of view 1489843217: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0448.JPG<br>- Threshold (error max): 2.43607<br>- Resection status: OK<br>- # points used for Resection: 7090<br>- # points validated by robust estimation: 6715<br>- % points validated: 0.947109<br><h4>Robust resection of view 1585140960: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0449.JPG<br>- Threshold (error max): 2.4657<br>- Resection status: OK<br>- # points used for Resection: 7118<br>- # points validated by robust estimation: 6749<br>- % points validated: 0.94816<br><h4>Robust resection of view 148546219: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0450.JPG<br>- Threshold (error max): 2.44951<br>- Resection status: OK<br>- # points used for Resection: 6404<br>- # points validated by robust estimation: 6111<br>- % points validated: 0.954247<br><h4>Robust resection of view 735163255: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0451.JPG<br>- Threshold (error max): 2.26423<br>- Resection status: OK<br>- # points used for Resection: 7723<br>- # points validated by robust estimation: 7388<br>- % points validated: 0.956623<br><h4>Robust resection of view 386321269: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0452.JPG<br>- Threshold (error max): 1.82595<br>- Resection status: OK<br>- # points used for Resection: 8432<br>- # points validated by robust estimation: 8049<br>- % points validated: 0.954578<br><h4>Robust resection of view 2019259212: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0453.JPG<br>- Threshold (error max): 2.11224<br>- Resection status: OK<br>- # points used for Resection: 7774<br>- # points validated by robust estimation: 7357<br>- % points validated: 0.94636<br><h4>Robust resection of view 948765935: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0454.JPG<br>- Threshold (error max): 2.3652<br>- Resection status: OK<br>- # points used for Resection: 7477<br>- # points validated by robust estimation: 7067<br>- % points validated: 0.945165<br><h4>Robust resection of view 1735337928: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0455.JPG<br>- Threshold (error max): 2.79906<br>- Resection status: OK<br>- # points used for Resection: 6207<br>- # points validated by robust estimation: 5907<br>- % points validated: 0.951667<br><h4>Robust resection of view 1745899359: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0456.JPG<br>- Threshold (error max): 2.1128<br>- Resection status: OK<br>- # points used for Resection: 5733<br>- # points validated by robust estimation: 5394<br>- % points validated: 0.940869<br><h4>Robust resection of view 1152552376: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0852.JPG<br>- Threshold (error max): 3.51573<br>- Resection status: OK<br>- # points used for Resection: 334<br>- # points validated by robust estimation: 315<br>- % points validated: 0.943114<br><h4>Robust resection of view 2041118902: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0850.JPG<br>- Threshold (error max): 3.68406<br>- Resection status: OK<br>- # points used for Resection: 573<br>- # points validated by robust estimation: 539<br>- % points validated: 0.940663<br><h4>Robust resection of view 680153085: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0318.JPG<br>- Threshold (error max): 3.35323<br>- Resection status: OK<br>- # points used for Resection: 702<br>- # points validated by robust estimation: 656<br>- % points validated: 0.934473<br><h4>Robust resection of view 1762074989: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0465.JPG<br>- Threshold (error max): 5.30862<br>- Resection status: OK<br>- # points used for Resection: 610<br>- # points validated by robust estimation: 571<br>- % points validated: 0.936066<br><h4>Robust resection of view 2135579451: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0849.JPG<br>- Threshold (error max): 4.16774<br>- Resection status: OK<br>- # points used for Resection: 589<br>- # points validated by robust estimation: 561<br>- % points validated: 0.952462<br><h4>Robust resection of view 1329000351: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0416.JPG<br>- Threshold (error max): 5.06128<br>- Resection status: OK<br>- # points used for Resection: 877<br>- # points validated by robust estimation: 809<br>- % points validated: 0.922463<br><h4>Robust resection of view 1946478564: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0406.JPG<br>- Threshold (error max): 4.65155<br>- Resection status: OK<br>- # points used for Resection: 1048<br>- # points validated by robust estimation: 986<br>- % points validated: 0.94084<br><h4>Robust resection of view 1526711873: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0415.JPG<br>- Threshold (error max): 4.4839<br>- Resection status: OK<br>- # points used for Resection: 1154<br>- # points validated by robust estimation: 1063<br>- % points validated: 0.921144<br><h4>Robust resection of view 1021358961: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0407.JPG<br>- Threshold (error max): 4.67714<br>- Resection status: OK<br>- # points used for Resection: 1237<br>- # points validated by robust estimation: 1166<br>- % points validated: 0.942603<br><h4>Robust resection of view 1057619675: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0464.JPG<br>- Threshold (error max): 5.23043<br>- Resection status: OK<br>- # points used for Resection: 763<br>- # points validated by robust estimation: 713<br>- % points validated: 0.934469<br><h4>Robust resection of view 388109857: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0410.JPG<br>- Threshold (error max): 5.36256<br>- Resection status: OK<br>- # points used for Resection: 1676<br>- # points validated by robust estimation: 1606<br>- % points validated: 0.958234<br><h4>Robust resection of view 1090772486: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0413.JPG<br>- Threshold (error max): 4.25565<br>- Resection status: OK<br>- # points used for Resection: 1544<br>- # points validated by robust estimation: 1441<br>- % points validated: 0.93329<br><h4>Robust resection of view 1291732115: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0460.JPG<br>- Threshold (error max): 4.07731<br>- Resection status: OK<br>- # points used for Resection: 1865<br>- # points validated by robust estimation: 1741<br>- % points validated: 0.933512<br><h4>Robust resection of view 396039687: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0408.JPG<br>- Threshold (error max): 3.75609<br>- Resection status: OK<br>- # points used for Resection: 1400<br>- # points validated by robust estimation: 1282<br>- % points validated: 0.915714<br><h4>Robust resection of view 575622140: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0463.JPG<br>- Threshold (error max): 4.66183<br>- Resection status: OK<br>- # points used for Resection: 950<br>- # points validated by robust estimation: 872<br>- % points validated: 0.917895<br><h4>Robust resection of view 1592274183: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0461.JPG<br>- Threshold (error max): 4.08908<br>- Resection status: OK<br>- # points used for Resection: 1821<br>- # points validated by robust estimation: 1688<br>- % points validated: 0.926963<br><h4>Robust resection of view 409142754: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0411.JPG<br>- Threshold (error max): 3.75723<br>- Resection status: OK<br>- # points used for Resection: 2331<br>- # points validated by robust estimation: 2170<br>- % points validated: 0.930931<br><h4>Robust resection of view 708095827: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0409.JPG<br>- Threshold (error max): 4.42421<br>- Resection status: OK<br>- # points used for Resection: 1414<br>- # points validated by robust estimation: 1327<br>- % points validated: 0.938472<br><h4>Robust resection of view 896756985: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0462.JPG<br>- Threshold (error max): 4.56204<br>- Resection status: OK<br>- # points used for Resection: 1184<br>- # points validated by robust estimation: 1097<br>- % points validated: 0.92652<br><h4>Robust resection of view 1854103797: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0459.JPG<br>- Threshold (error max): 4.58175<br>- Resection status: OK<br>- # points used for Resection: 2803<br>- # points validated by robust estimation: 2621<br>- % points validated: 0.93507<br><h4>Robust resection of view 1970449182: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0425.JPG<br>- Threshold (error max): 3.99051<br>- Resection status: OK<br>- # points used for Resection: 1531<br>- # points validated by robust estimation: 1408<br>- % points validated: 0.91966<br><h4>Robust resection of view 1987984843: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0414.JPG<br>- Threshold (error max): 3.91898<br>- Resection status: OK<br>- # points used for Resection: 1526<br>- # points validated by robust estimation: 1409<br>- % points validated: 0.923329<br><h4>Robust resection of view 1433378235: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0412.JPG<br>- Threshold (error max): 3.51417<br>- Resection status: OK<br>- # points used for Resection: 2516<br>- # points validated by robust estimation: 2325<br>- % points validated: 0.924086<br><h4>Robust resection of view 1436037565: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0457.JPG<br>- Threshold (error max): 2.67054<br>- Resection status: OK<br>- # points used for Resection: 4690<br>- # points validated by robust estimation: 4405<br>- % points validated: 0.939232<br><h4>Robust resection of view 1293280083: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0426.JPG<br>- Threshold (error max): 3.43856<br>- Resection status: OK<br>- # points used for Resection: 2736<br>- # points validated by robust estimation: 2561<br>- % points validated: 0.936038<br><h4>Robust resection of view 812763900: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0458.JPG<br>- Threshold (error max): 2.91529<br>- Resection status: OK<br>- # points used for Resection: 4412<br>- # points validated by robust estimation: 4119<br>- % points validated: 0.93359<br><h4>Robust resection of view 1623289782: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0421.JPG<br>- Threshold (error max): 9.35312<br>- Resection status: OK<br>- # points used for Resection: 393<br>- # points validated by robust estimation: 373<br>- % points validated: 0.949109<br><h4>Robust resection of view 510611777: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0380.JPG<br>- Threshold (error max): 6.67593<br>- Resection status: OK<br>- # points used for Resection: 357<br>- # points validated by robust estimation: 324<br>- % points validated: 0.907563<br><h4>Robust resection of view 727062267: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0855.JPG<br>- Threshold (error max): 3.39385<br>- Resection status: OK<br>- # points used for Resection: 1113<br>- # points validated by robust estimation: 1068<br>- % points validated: 0.959569<br><h4>Robust resection of view 208452386: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0854.JPG<br>- Threshold (error max): 2.69283<br>- Resection status: OK<br>- # points used for Resection: 862<br>- # points validated by robust estimation: 811<br>- % points validated: 0.940835<br><h4>Robust resection of view 1688048702: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0471.JPG<br>- Threshold (error max): 5.10723<br>- Resection status: OK<br>- # points used for Resection: 1193<br>- # points validated by robust estimation: 1070<br>- % points validated: 0.896899<br><h4>Robust resection of view 1168096395: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0417.JPG<br>- Threshold (error max): 4.56123<br>- Resection status: OK<br>- # points used for Resection: 1209<br>- # points validated by robust estimation: 1145<br>- % points validated: 0.947064<br><h4>Robust resection of view 1005518957: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0470.JPG<br>- Threshold (error max): 5.07206<br>- Resection status: OK<br>- # points used for Resection: 1381<br>- # points validated by robust estimation: 1258<br>- % points validated: 0.910934<br><h4>Robust resection of view 1450028255: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0469.JPG<br>- Threshold (error max): 6.14465<br>- Resection status: OK<br>- # points used for Resection: 1557<br>- # points validated by robust estimation: 1438<br>- % points validated: 0.923571<br><h4>Robust resection of view 1385237335: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0382.JPG<br>- Threshold (error max): 6.43501<br>- Resection status: OK<br>- # points used for Resection: 320<br>- # points validated by robust estimation: 298<br>- % points validated: 0.93125<br><h4>Robust resection of view 2094633230: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0846.JPG<br>- Threshold (error max): 3.65084<br>- Resection status: OK<br>- # points used for Resection: 1456<br>- # points validated by robust estimation: 1332<br>- % points validated: 0.914835<br><h4>Robust resection of view 565112667: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0381.JPG<br>- Threshold (error max): 5.73371<br>- Resection status: OK<br>- # points used for Resection: 343<br>- # points validated by robust estimation: 308<br>- % points validated: 0.897959<br><h4>Robust resection of view 1609983183: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0777.JPG<br>- Threshold (error max): 2.53983<br>- Resection status: OK<br>- # points used for Resection: 1683<br>- # points validated by robust estimation: 1547<br>- % points validated: 0.919192<br><h4>Robust resection of view 1715781920: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0402.JPG<br>- Threshold (error max): 6.00976<br>- Resection status: OK<br>- # points used for Resection: 1763<br>- # points validated by robust estimation: 1668<br>- % points validated: 0.946115<br><h4>Robust resection of view 1900968899: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0420.JPG<br>- Threshold (error max): 7.65056<br>- Resection status: OK<br>- # points used for Resection: 507<br>- # points validated by robust estimation: 475<br>- % points validated: 0.936884<br><h4>Robust resection of view 1843381740: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0853.JPG<br>- Threshold (error max): 2.4973<br>- Resection status: OK<br>- # points used for Resection: 1780<br>- # points validated by robust estimation: 1653<br>- % points validated: 0.928652<br><h4>Robust resection of view 1560527417: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0401.JPG<br>- Threshold (error max): 7.46825<br>- Resection status: OK<br>- # points used for Resection: 985<br>- # points validated by robust estimation: 929<br>- % points validated: 0.943147<br><h4>Robust resection of view 1952019448: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0418.JPG<br>- Threshold (error max): 4.92736<br>- Resection status: OK<br>- # points used for Resection: 1111<br>- # points validated by robust estimation: 1061<br>- % points validated: 0.954996<br><h4>Robust resection of view 1521835157: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0419.JPG<br>- Threshold (error max): 6.88618<br>- Resection status: OK<br>- # points used for Resection: 932<br>- # points validated by robust estimation: 895<br>- % points validated: 0.9603<br><h4>Robust resection of view 1234976934: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0856.JPG<br>- Threshold (error max): 2.44905<br>- Resection status: OK<br>- # points used for Resection: 2329<br>- # points validated by robust estimation: 2196<br>- % points validated: 0.942894<br><h4>Robust resection of view 174622256: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0400.JPG<br>- Threshold (error max): 7.35563<br>- Resection status: OK<br>- # points used for Resection: 768<br>- # points validated by robust estimation: 725<br>- % points validated: 0.94401<br><h4>Robust resection of view 1191435894: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0778.JPG<br>- Threshold (error max): 3.03991<br>- Resection status: OK<br>- # points used for Resection: 1664<br>- # points validated by robust estimation: 1531<br>- % points validated: 0.920072<br><h4>Robust resection of view 2109070982: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0404.JPG<br>- Threshold (error max): 4.29257<br>- Resection status: OK<br>- # points used for Resection: 2423<br>- # points validated by robust estimation: 2284<br>- % points validated: 0.942633<br><h4>Robust resection of view 413961540: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0848.JPG<br>- Threshold (error max): 2.61007<br>- Resection status: OK<br>- # points used for Resection: 3175<br>- # points validated by robust estimation: 2977<br>- % points validated: 0.937638<br><h4>Robust resection of view 1806625623: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0468.JPG<br>- Threshold (error max): 4.5254<br>- Resection status: OK<br>- # points used for Resection: 2006<br>- # points validated by robust estimation: 1833<br>- % points validated: 0.913759<br><h4>Robust resection of view 1823777485: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0403.JPG<br>- Threshold (error max): 5.38929<br>- Resection status: OK<br>- # points used for Resection: 1963<br>- # points validated by robust estimation: 1847<br>- % points validated: 0.940907<br><h4>Robust resection of view 1760309795: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0851.JPG<br>- Threshold (error max): 2.51639<br>- Resection status: OK<br>- # points used for Resection: 3755<br>- # points validated by robust estimation: 3553<br>- % points validated: 0.946205<br><h4>Robust resection of view 1019734947: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0405.JPG<br>- Threshold (error max): 4.14586<br>- Resection status: OK<br>- # points used for Resection: 2567<br>- # points validated by robust estimation: 2431<br>- % points validated: 0.94702<br><h4>Robust resection of view 1630985422: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0847.JPG<br>- Threshold (error max): 2.95756<br>- Resection status: OK<br>- # points used for Resection: 2403<br>- # points validated by robust estimation: 2226<br>- % points validated: 0.926342<br><h4>Robust resection of view 96141567: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0467.JPG<br>- Threshold (error max): 3.80164<br>- Resection status: OK<br>- # points used for Resection: 2945<br>- # points validated by robust estimation: 2728<br>- % points validated: 0.926316<br><h4>Robust resection of view 267822035: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0466.JPG<br>- Threshold (error max): 3.42273<br>- Resection status: OK<br>- # points used for Resection: 3545<br>- # points validated by robust estimation: 3298<br>- % points validated: 0.930324<br><h4>Robust resection of view 1746558907: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0831.JPG<br>- Threshold (error max): 14.3724<br>- Resection status: OK<br>- # points used for Resection: 384<br>- # points validated by robust estimation: 327<br>- % points validated: 0.851562<br><h4>Robust resection of view 1769152854: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0830.JPG<br>- Threshold (error max): 17.9844<br>- Resection status: OK<br>- # points used for Resection: 407<br>- # points validated by robust estimation: 354<br>- % points validated: 0.869779<br><h4>Robust resection of view 1154787136: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0828.JPG<br>- Threshold (error max): 14.0628<br>- Resection status: OK<br>- # points used for Resection: 458<br>- # points validated by robust estimation: 412<br>- % points validated: 0.899563<br><h4>Robust resection of view 1147350199: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0487.JPG<br>- Threshold (error max): 7.56382<br>- Resection status: OK<br>- # points used for Resection: 849<br>- # points validated by robust estimation: 769<br>- % points validated: 0.905771<br><h4>Robust resection of view 956417087: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0493.JPG<br>- Threshold (error max): 10.7751<br>- Resection status: OK<br>- # points used for Resection: 796<br>- # points validated by robust estimation: 731<br>- % points validated: 0.918342<br><h4>Robust resection of view 2112147658: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0490.JPG<br>- Threshold (error max): 11.3829<br>- Resection status: OK<br>- # points used for Resection: 948<br>- # points validated by robust estimation: 865<br>- % points validated: 0.912447<br><h4>Robust resection of view 1782888982: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0491.JPG<br>- Threshold (error max): 8.72248<br>- Resection status: OK<br>- # points used for Resection: 1011<br>- # points validated by robust estimation: 929<br>- % points validated: 0.918892<br><h4>Robust resection of view 770404463: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0829.JPG<br>- Threshold (error max): 14.3738<br>- Resection status: OK<br>- # points used for Resection: 419<br>- # points validated by robust estimation: 372<br>- % points validated: 0.887828<br><h4>Robust resection of view 1924869982: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0489.JPG<br>- Threshold (error max): 9.40158<br>- Resection status: OK<br>- # points used for Resection: 965<br>- # points validated by robust estimation: 876<br>- % points validated: 0.907772<br><h4>Robust resection of view 283209132: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0485.JPG<br>- Threshold (error max): 9.89874<br>- Resection status: OK<br>- # points used for Resection: 581<br>- # points validated by robust estimation: 533<br>- % points validated: 0.917384<br><h4>Robust resection of view 1681949219: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0494.JPG<br>- Threshold (error max): 12.4417<br>- Resection status: OK<br>- # points used for Resection: 548<br>- # points validated by robust estimation: 502<br>- % points validated: 0.916058<br><h4>Robust resection of view 398591934: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0397.JPG<br>- Threshold (error max): 3.75468<br>- Resection status: OK<br>- # points used for Resection: 1722<br>- # points validated by robust estimation: 1585<br>- % points validated: 0.920441<br><h4>Robust resection of view 357860631: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0386.JPG<br>- Threshold (error max): 10.0243<br>- Resection status: OK<br>- # points used for Resection: 937<br>- # points validated by robust estimation: 892<br>- % points validated: 0.951974<br><h4>Robust resection of view 73119365: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0488.JPG<br>- Threshold (error max): 7.51321<br>- Resection status: OK<br>- # points used for Resection: 855<br>- # points validated by robust estimation: 767<br>- % points validated: 0.897076<br><h4>Robust resection of view 2122452559: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0792.JPG<br>- Threshold (error max): 31.102<br>- Resection status: OK<br>- # points used for Resection: 277<br>- # points validated by robust estimation: 223<br>- % points validated: 0.805054<br><h4>Robust resection of view 335901015: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0377.JPG<br>- Threshold (error max): 5.06506<br>- Resection status: OK<br>- # points used for Resection: 1882<br>- # points validated by robust estimation: 1694<br>- % points validated: 0.900106<br><h4>Robust resection of view 663288927: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0398.JPG<br>- Threshold (error max): 3.8059<br>- Resection status: OK<br>- # points used for Resection: 2002<br>- # points validated by robust estimation: 1873<br>- % points validated: 0.935564<br><h4>Robust resection of view 737104528: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0399.JPG<br>- Threshold (error max): 3.34601<br>- Resection status: OK<br>- # points used for Resection: 2538<br>- # points validated by robust estimation: 2381<br>- % points validated: 0.93814<br><h4>Robust resection of view 1135006662: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0472.JPG<br>- Threshold (error max): 4.40466<br>- Resection status: OK<br>- # points used for Resection: 2662<br>- # points validated by robust estimation: 2498<br>- % points validated: 0.938392<br><h4>Robust resection of view 1950899662: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0780.JPG<br>- Threshold (error max): 6.46248<br>- Resection status: OK<br>- # points used for Resection: 2435<br>- # points validated by robust estimation: 2191<br>- % points validated: 0.899795<br><h4>Robust resection of view 410224080: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0779.JPG<br>- Threshold (error max): 5.26376<br>- Resection status: OK<br>- # points used for Resection: 3241<br>- # points validated by robust estimation: 3023<br>- % points validated: 0.932737<br><h4>Robust resection of view 967510705: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0492.JPG<br>- Threshold (error max): 10.0476<br>- Resection status: OK<br>- # points used for Resection: 945<br>- # points validated by robust estimation: 874<br>- % points validated: 0.924868<br><h4>Robust resection of view 2020850595: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0776.JPG<br>- Threshold (error max): 4.12583<br>- Resection status: OK<br>- # points used for Resection: 3417<br>- # points validated by robust estimation: 3179<br>- % points validated: 0.930348<br><h4>Robust resection of view 1773989453: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0383.JPG<br>- Threshold (error max): 2.7483<br>- Resection status: OK<br>- # points used for Resection: 3491<br>- # points validated by robust estimation: 3199<br>- % points validated: 0.916356<br><h4>Robust resection of view 160114050: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0486.JPG<br>- Threshold (error max): 9.41613<br>- Resection status: OK<br>- # points used for Resection: 736<br>- # points validated by robust estimation: 683<br>- % points validated: 0.927989<br><h4>Robust resection of view 19306466: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0379.JPG<br>- Threshold (error max): 3.0308<br>- Resection status: OK<br>- # points used for Resection: 3118<br>- # points validated by robust estimation: 2869<br>- % points validated: 0.920141<br><h4>Robust resection of view 1345684116: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0385.JPG<br>- Threshold (error max): 7.71594<br>- Resection status: OK<br>- # points used for Resection: 1406<br>- # points validated by robust estimation: 1328<br>- % points validated: 0.944523<br><h4>Robust resection of view 1825877196: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0378.JPG<br>- Threshold (error max): 4.04353<br>- Resection status: OK<br>- # points used for Resection: 2444<br>- # points validated by robust estimation: 2190<br>- % points validated: 0.896072<br><h4>Robust resection of view 1078892076: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0845.JPG<br>- Threshold (error max): 2.34266<br>- Resection status: OK<br>- # points used for Resection: 3305<br>- # points validated by robust estimation: 2987<br>- % points validated: 0.903782<br><h4>Robust resection of view 1940500995: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0384.JPG<br>- Threshold (error max): 3.76383<br>- Resection status: OK<br>- # points used for Resection: 2471<br>- # points validated by robust estimation: 2256<br>- % points validated: 0.912991<br><h4>Robust resection of view 2108174283: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0389.JPG<br>- Threshold (error max): 7.38024<br>- Resection status: OK<br>- # points used for Resection: 1029<br>- # points validated by robust estimation: 955<br>- % points validated: 0.928086<br><h4>Robust resection of view 1254767942: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0481.JPG<br>- Threshold (error max): 10.3325<br>- Resection status: OK<br>- # points used for Resection: 951<br>- # points validated by robust estimation: 872<br>- % points validated: 0.91693<br><h4>Robust resection of view 691711482: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0793.JPG<br>- Threshold (error max): 7.21958<br>- Resection status: OK<br>- # points used for Resection: 1237<br>- # points validated by robust estimation: 1050<br>- % points validated: 0.848828<br><h4>Robust resection of view 1142648214: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0791.JPG<br>- Threshold (error max): 6.00341<br>- Resection status: OK<br>- # points used for Resection: 802<br>- # points validated by robust estimation: 618<br>- % points validated: 0.770574<br><h4>Robust resection of view 627602958: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0794.JPG<br>- Threshold (error max): 6.86244<br>- Resection status: OK<br>- # points used for Resection: 1330<br>- # points validated by robust estimation: 1142<br>- % points validated: 0.858647<br><h4>Robust resection of view 499907166: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0797.JPG<br>- Threshold (error max): 6.23327<br>- Resection status: OK<br>- # points used for Resection: 1714<br>- # points validated by robust estimation: 1539<br>- % points validated: 0.8979<br><h4>Robust resection of view 1333538276: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0388.JPG<br>- Threshold (error max): 5.77319<br>- Resection status: OK<br>- # points used for Resection: 1845<br>- # points validated by robust estimation: 1735<br>- % points validated: 0.940379<br><h4>Robust resection of view 1824249704: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0798.JPG<br>- Threshold (error max): 5.57258<br>- Resection status: OK<br>- # points used for Resection: 1840<br>- # points validated by robust estimation: 1655<br>- % points validated: 0.899457<br><h4>Robust resection of view 1698291250: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0483.JPG<br>- Threshold (error max): 7.42281<br>- Resection status: OK<br>- # points used for Resection: 2177<br>- # points validated by robust estimation: 2028<br>- % points validated: 0.931557<br><h4>Robust resection of view 1881902751: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0395.JPG<br>- Threshold (error max): 4.71181<br>- Resection status: OK<br>- # points used for Resection: 2517<br>- # points validated by robust estimation: 2310<br>- % points validated: 0.917759<br><h4>Robust resection of view 534649606: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0825.JPG<br>- Threshold (error max): 3.94317<br>- Resection status: OK<br>- # points used for Resection: 2440<br>- # points validated by robust estimation: 2284<br>- % points validated: 0.936066<br><h4>Robust resection of view 1842584075: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0800.JPG<br>- Threshold (error max): 5.50374<br>- Resection status: OK<br>- # points used for Resection: 1196<br>- # points validated by robust estimation: 1086<br>- % points validated: 0.908027<br><h4>Robust resection of view 410576073: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0834.JPG<br>- Threshold (error max): 12.3681<br>- Resection status: OK<br>- # points used for Resection: 1943<br>- # points validated by robust estimation: 1683<br>- % points validated: 0.866186<br><h4>Robust resection of view 2017175829: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0496.JPG<br>- Threshold (error max): 3.50319<br>- Resection status: OK<br>- # points used for Resection: 2856<br>- # points validated by robust estimation: 2614<br>- % points validated: 0.915266<br><h4>Robust resection of view 760516936: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0387.JPG<br>- Threshold (error max): 5.46231<br>- Resection status: OK<br>- # points used for Resection: 1769<br>- # points validated by robust estimation: 1699<br>- % points validated: 0.96043<br><h4>Robust resection of view 1931296072: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0844.JPG<br>- Threshold (error max): 3.07354<br>- Resection status: OK<br>- # points used for Resection: 3469<br>- # points validated by robust estimation: 3214<br>- % points validated: 0.926492<br><h4>Robust resection of view 498893618: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0835.JPG<br>- Threshold (error max): 23.7823<br>- Resection status: OK<br>- # points used for Resection: 1416<br>- # points validated by robust estimation: 1250<br>- % points validated: 0.882768<br><h4>Robust resection of view 331976066: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0484.JPG<br>- Threshold (error max): 4.63496<br>- Resection status: OK<br>- # points used for Resection: 3378<br>- # points validated by robust estimation: 3092<br>- % points validated: 0.915335<br><h4>Robust resection of view 950165126: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0796.JPG<br>- Threshold (error max): 7.40803<br>- Resection status: OK<br>- # points used for Resection: 1586<br>- # points validated by robust estimation: 1413<br>- % points validated: 0.890921<br><h4>Robust resection of view 557322904: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0390.JPG<br>- Threshold (error max): 8.52508<br>- Resection status: OK<br>- # points used for Resection: 782<br>- # points validated by robust estimation: 725<br>- % points validated: 0.92711<br><h4>Robust resection of view 133991141: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0393.JPG<br>- Threshold (error max): 7.62337<br>- Resection status: OK<br>- # points used for Resection: 1328<br>- # points validated by robust estimation: 1192<br>- % points validated: 0.89759<br><h4>Robust resection of view 312864979: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0833.JPG<br>- Threshold (error max): 10.2343<br>- Resection status: OK<br>- # points used for Resection: 2625<br>- # points validated by robust estimation: 2333<br>- % points validated: 0.888762<br><h4>Robust resection of view 1051463941: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0394.JPG<br>- Threshold (error max): 4.81871<br>- Resection status: OK<br>- # points used for Resection: 2246<br>- # points validated by robust estimation: 2026<br>- % points validated: 0.902048<br><h4>Robust resection of view 1930547132: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0832.JPG<br>- Threshold (error max): 5.27945<br>- Resection status: OK<br>- # points used for Resection: 4239<br>- # points validated by robust estimation: 3816<br>- % points validated: 0.900212<br><h4>Robust resection of view 938365159: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0826.JPG<br>- Threshold (error max): 3.17735<br>- Resection status: OK<br>- # points used for Resection: 3925<br>- # points validated by robust estimation: 3683<br>- % points validated: 0.938344<br><h4>Robust resection of view 1628391447: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0795.JPG<br>- Threshold (error max): 7.38219<br>- Resection status: OK<br>- # points used for Resection: 1460<br>- # points validated by robust estimation: 1272<br>- % points validated: 0.871233<br><h4>Robust resection of view 729456381: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0495.JPG<br>- Threshold (error max): 2.90354<br>- Resection status: OK<br>- # points used for Resection: 4362<br>- # points validated by robust estimation: 4003<br>- % points validated: 0.917698<br><h4>Robust resection of view 1394852540: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0396.JPG<br>- Threshold (error max): 3.22661<br>- Resection status: OK<br>- # points used for Resection: 3670<br>- # points validated by robust estimation: 3448<br>- % points validated: 0.93951<br><h4>Robust resection of view 1393660307: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0799.JPG<br>- Threshold (error max): 6.1219<br>- Resection status: OK<br>- # points used for Resection: 1684<br>- # points validated by robust estimation: 1547<br>- % points validated: 0.918646<br><h4>Robust resection of view 974179374: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0827.JPG<br>- Threshold (error max): 2.51934<br>- Resection status: OK<br>- # points used for Resection: 4938<br>- # points validated by robust estimation: 4603<br>- % points validated: 0.932159<br><h4>Robust resection of view 762548778: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0504.JPG<br>- Threshold (error max): 6.18125<br>- Resection status: OK<br>- # points used for Resection: 1264<br>- # points validated by robust estimation: 1166<br>- % points validated: 0.922468<br><h4>Robust resection of view 1974143753: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0503.JPG<br>- Threshold (error max): 5.62032<br>- Resection status: OK<br>- # points used for Resection: 1555<br>- # points validated by robust estimation: 1425<br>- % points validated: 0.916399<br><h4>Robust resection of view 651356094: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0346.JPG<br>- Threshold (error max): 5.23939<br>- Resection status: OK<br>- # points used for Resection: 1951<br>- # points validated by robust estimation: 1815<br>- % points validated: 0.930292<br><h4>Robust resection of view 1193889794: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0801.JPG<br>- Threshold (error max): 4.27259<br>- Resection status: OK<br>- # points used for Resection: 2343<br>- # points validated by robust estimation: 2145<br>- % points validated: 0.915493<br><h4>Robust resection of view 38882138: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0823.JPG<br>- Threshold (error max): 3.96732<br>- Resection status: OK<br>- # points used for Resection: 2330<br>- # points validated by robust estimation: 2148<br>- % points validated: 0.921888<br><h4>Robust resection of view 489939288: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0348.JPG<br>- Threshold (error max): 4.79194<br>- Resection status: OK<br>- # points used for Resection: 2376<br>- # points validated by robust estimation: 2206<br>- % points validated: 0.928451<br><h4>Robust resection of view 251579852: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0837.JPG<br>- Threshold (error max): 5.59835<br>- Resection status: OK<br>- # points used for Resection: 2459<br>- # points validated by robust estimation: 1991<br>- % points validated: 0.809679<br><h4>Robust resection of view 2102904891: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0352.JPG<br>- Threshold (error max): 4.00737<br>- Resection status: OK<br>- # points used for Resection: 2418<br>- # points validated by robust estimation: 2224<br>- % points validated: 0.919768<br><h4>Robust resection of view 830218466: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0802.JPG<br>- Threshold (error max): 5.62367<br>- Resection status: OK<br>- # points used for Resection: 1345<br>- # points validated by robust estimation: 1239<br>- % points validated: 0.92119<br><h4>Robust resection of view 939695431: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0790.JPG<br>- Threshold (error max): 5.8863<br>- Resection status: OK<br>- # points used for Resection: 2817<br>- # points validated by robust estimation: 2459<br>- % points validated: 0.872914<br><h4>Robust resection of view 1817812993: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0351.JPG<br>- Threshold (error max): 4.55473<br>- Resection status: OK<br>- # points used for Resection: 2819<br>- # points validated by robust estimation: 2607<br>- % points validated: 0.924796<br><h4>Robust resection of view 1833774641: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0350.JPG<br>- Threshold (error max): 4.27711<br>- Resection status: OK<br>- # points used for Resection: 2419<br>- # points validated by robust estimation: 2211<br>- % points validated: 0.914014<br><h4>Robust resection of view 1315116586: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0500.JPG<br>- Threshold (error max): 4.35799<br>- Resection status: OK<br>- # points used for Resection: 2383<br>- # points validated by robust estimation: 2235<br>- % points validated: 0.937893<br><h4>Robust resection of view 1702209232: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0824.JPG<br>- Threshold (error max): 3.88374<br>- Resection status: OK<br>- # points used for Resection: 3669<br>- # points validated by robust estimation: 3440<br>- % points validated: 0.937585<br><h4>Robust resection of view 367951786: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0502.JPG<br>- Threshold (error max): 5.38743<br>- Resection status: OK<br>- # points used for Resection: 1537<br>- # points validated by robust estimation: 1414<br>- % points validated: 0.919974<br><h4>Robust resection of view 1017676507: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0788.JPG<br>- Threshold (error max): 17.744<br>- Resection status: OK<br>- # points used for Resection: 1206<br>- # points validated by robust estimation: 1077<br>- % points validated: 0.893035<br><h4>Robust resection of view 1310682431: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0789.JPG<br>- Threshold (error max): 10.064<br>- Resection status: OK<br>- # points used for Resection: 1732<br>- # points validated by robust estimation: 1488<br>- % points validated: 0.859122<br><h4>Robust resection of view 615354903: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0781.JPG<br>- Threshold (error max): 4.84079<br>- Resection status: OK<br>- # points used for Resection: 2717<br>- # points validated by robust estimation: 2433<br>- % points validated: 0.895473<br><h4>Robust resection of view 2121534242: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0501.JPG<br>- Threshold (error max): 5.18172<br>- Resection status: OK<br>- # points used for Resection: 1750<br>- # points validated by robust estimation: 1608<br>- % points validated: 0.918857<br><h4>Robust resection of view 1685913053: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0505.JPG<br>- Threshold (error max): 6.99962<br>- Resection status: OK<br>- # points used for Resection: 1197<br>- # points validated by robust estimation: 1111<br>- % points validated: 0.928154<br><h4>Robust resection of view 2027662505: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0480.JPG<br>- Threshold (error max): 3.2485<br>- Resection status: OK<br>- # points used for Resection: 3053<br>- # points validated by robust estimation: 2843<br>- % points validated: 0.931215<br><h4>Robust resection of view 1199824408: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0347.JPG<br>- Threshold (error max): 4.32721<br>- Resection status: OK<br>- # points used for Resection: 2217<br>- # points validated by robust estimation: 2030<br>- % points validated: 0.915652<br><h4>Robust resection of view 279719230: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0836.JPG<br>- Threshold (error max): 9.09149<br>- Resection status: OK<br>- # points used for Resection: 4356<br>- # points validated by robust estimation: 4049<br>- % points validated: 0.929523<br><h4>Robust resection of view 2035507213: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0391.JPG<br>- Threshold (error max): 3.3047<br>- Resection status: OK<br>- # points used for Resection: 4556<br>- # points validated by robust estimation: 4316<br>- % points validated: 0.947322<br><h4>Robust resection of view 1274469463: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0349.JPG<br>- Threshold (error max): 4.39965<br>- Resection status: OK<br>- # points used for Resection: 2283<br>- # points validated by robust estimation: 2109<br>- % points validated: 0.923784<br><h4>Robust resection of view 1010224285: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0497.JPG<br>- Threshold (error max): 2.82868<br>- Resection status: OK<br>- # points used for Resection: 4013<br>- # points validated by robust estimation: 3751<br>- % points validated: 0.934712<br><h4>Robust resection of view 1234485008: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0499.JPG<br>- Threshold (error max): 4.12916<br>- Resection status: OK<br>- # points used for Resection: 3116<br>- # points validated by robust estimation: 2961<br>- % points validated: 0.950257<br><h4>Robust resection of view 739329626: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0498.JPG<br>- Threshold (error max): 2.78615<br>- Resection status: OK<br>- # points used for Resection: 4455<br>- # points validated by robust estimation: 4196<br>- % points validated: 0.941863<br><h4>Robust resection of view 576642373: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0482.JPG<br>- Threshold (error max): 2.10782<br>- Resection status: OK<br>- # points used for Resection: 5249<br>- # points validated by robust estimation: 4955<br>- % points validated: 0.943989<br><h4>Robust resection of view 8440670: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0392.JPG<br>- Threshold (error max): 3.89118<br>- Resection status: OK<br>- # points used for Resection: 4092<br>- # points validated by robust estimation: 3893<br>- % points validated: 0.951369<br><h4>Robust resection of view 616909967: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0803.JPG<br>- Threshold (error max): 4.11017<br>- Resection status: OK<br>- # points used for Resection: 1908<br>- # points validated by robust estimation: 1785<br>- % points validated: 0.935535<br><h4>Robust resection of view 846450664: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0509.JPG<br>- Threshold (error max): 6.11381<br>- Resection status: OK<br>- # points used for Resection: 2207<br>- # points validated by robust estimation: 2054<br>- % points validated: 0.930675<br><h4>Robust resection of view 176436021: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0473.JPG<br>- Threshold (error max): 4.22742<br>- Resection status: OK<br>- # points used for Resection: 2231<br>- # points validated by robust estimation: 2079<br>- % points validated: 0.931869<br><h4>Robust resection of view 1182657134: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0508.JPG<br>- Threshold (error max): 5.50751<br>- Resection status: OK<br>- # points used for Resection: 2715<br>- # points validated by robust estimation: 2544<br>- % points validated: 0.937017<br><h4>Robust resection of view 1232196596: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0357.JPG<br>- Threshold (error max): 4.4262<br>- Resection status: OK<br>- # points used for Resection: 2894<br>- # points validated by robust estimation: 2628<br>- % points validated: 0.908086<br><h4>Robust resection of view 1327173020: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0821.JPG<br>- Threshold (error max): 5.94209<br>- Resection status: OK<br>- # points used for Resection: 1224<br>- # points validated by robust estimation: 1152<br>- % points validated: 0.941176<br><h4>Robust resection of view 894113863: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0341.JPG<br>- Threshold (error max): 7.2719<br>- Resection status: OK<br>- # points used for Resection: 3022<br>- # points validated by robust estimation: 2756<br>- % points validated: 0.911979<br><h4>Robust resection of view 1644229526: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0838.JPG<br>- Threshold (error max): 4.22243<br>- Resection status: OK<br>- # points used for Resection: 3237<br>- # points validated by robust estimation: 2906<br>- % points validated: 0.897745<br><h4>Robust resection of view 1450667938: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0513.JPG<br>- Threshold (error max): 3.3974<br>- Resection status: OK<br>- # points used for Resection: 3720<br>- # points validated by robust estimation: 3410<br>- % points validated: 0.916667<br><h4>Robust resection of view 1604108770: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0775.JPG<br>- Threshold (error max): 2.79961<br>- Resection status: OK<br>- # points used for Resection: 3380<br>- # points validated by robust estimation: 2979<br>- % points validated: 0.881361<br><h4>Robust resection of view 1242744831: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0511.JPG<br>- Threshold (error max): 4.97926<br>- Resection status: OK<br>- # points used for Resection: 2530<br>- # points validated by robust estimation: 2276<br>- % points validated: 0.899605<br><h4>Robust resection of view 59667858: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0343.JPG<br>- Threshold (error max): 5.85717<br>- Resection status: OK<br>- # points used for Resection: 4337<br>- # points validated by robust estimation: 4031<br>- % points validated: 0.929444<br><h4>Robust resection of view 180348034: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0839.JPG<br>- Threshold (error max): 3.91437<br>- Resection status: OK<br>- # points used for Resection: 2275<br>- # points validated by robust estimation: 2015<br>- % points validated: 0.885714<br><h4>Robust resection of view 1305762626: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0354.JPG<br>- Threshold (error max): 3.23623<br>- Resection status: OK<br>- # points used for Resection: 4629<br>- # points validated by robust estimation: 4228<br>- % points validated: 0.913372<br><h4>Robust resection of view 1920201094: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0785.JPG<br>- Threshold (error max): 6.32448<br>- Resection status: OK<br>- # points used for Resection: 1180<br>- # points validated by robust estimation: 1008<br>- % points validated: 0.854237<br><h4>Robust resection of view 939091837: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0822.JPG<br>- Threshold (error max): 3.7384<br>- Resection status: OK<br>- # points used for Resection: 2612<br>- # points validated by robust estimation: 2451<br>- % points validated: 0.938361<br><h4>Robust resection of view 997985548: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0507.JPG<br>- Threshold (error max): 3.80389<br>- Resection status: OK<br>- # points used for Resection: 4308<br>- # points validated by robust estimation: 4016<br>- % points validated: 0.932219<br><h4>Robust resection of view 335963241: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0356.JPG<br>- Threshold (error max): 4.34912<br>- Resection status: OK<br>- # points used for Resection: 2999<br>- # points validated by robust estimation: 2730<br>- % points validated: 0.910303<br><h4>Robust resection of view 661841386: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0512.JPG<br>- Threshold (error max): 3.9648<br>- Resection status: OK<br>- # points used for Resection: 3213<br>- # points validated by robust estimation: 2938<br>- % points validated: 0.91441<br><h4>Robust resection of view 1406272016: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0782.JPG<br>- Threshold (error max): 6.40193<br>- Resection status: OK<br>- # points used for Resection: 2016<br>- # points validated by robust estimation: 1831<br>- % points validated: 0.908234<br><h4>Robust resection of view 1221020760: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0376.JPG<br>- Threshold (error max): 3.30605<br>- Resection status: OK<br>- # points used for Resection: 3463<br>- # points validated by robust estimation: 3213<br>- % points validated: 0.927808<br><h4>Robust resection of view 274079413: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0783.JPG<br>- Threshold (error max): 6.55135<br>- Resection status: OK<br>- # points used for Resection: 1800<br>- # points validated by robust estimation: 1617<br>- % points validated: 0.898333<br><h4>Robust resection of view 1295727057: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0355.JPG<br>- Threshold (error max): 4.31807<br>- Resection status: OK<br>- # points used for Resection: 3451<br>- # points validated by robust estimation: 3183<br>- % points validated: 0.922341<br><h4>Robust resection of view 929207838: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0342.JPG<br>- Threshold (error max): 7.28188<br>- Resection status: OK<br>- # points used for Resection: 3330<br>- # points validated by robust estimation: 3071<br>- % points validated: 0.922222<br><h4>Robust resection of view 926992196: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0736.JPG<br>- Threshold (error max): 4.45482<br>- Resection status: OK<br>- # points used for Resection: 2783<br>- # points validated by robust estimation: 2321<br>- % points validated: 0.833992<br><h4>Robust resection of view 132480453: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0787.JPG<br>- Threshold (error max): 5.99299<br>- Resection status: OK<br>- # points used for Resection: 2733<br>- # points validated by robust estimation: 2468<br>- % points validated: 0.903037<br><h4>Robust resection of view 1360451870: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0506.JPG<br>- Threshold (error max): 2.96148<br>- Resection status: OK<br>- # points used for Resection: 5745<br>- # points validated by robust estimation: 5375<br>- % points validated: 0.935596<br><h4>Robust resection of view 50694595: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0353.JPG<br>- Threshold (error max): 3.61892<br>- Resection status: OK<br>- # points used for Resection: 5399<br>- # points validated by robust estimation: 5061<br>- % points validated: 0.937396<br><h4>Robust resection of view 1699874069: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0345.JPG<br>- Threshold (error max): 3.42521<br>- Resection status: OK<br>- # points used for Resection: 7286<br>- # points validated by robust estimation: 6751<br>- % points validated: 0.926571<br><h4>Robust resection of view 270100980: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0344.JPG<br>- Threshold (error max): 4.30261<br>- Resection status: OK<br>- # points used for Resection: 6183<br>- # points validated by robust estimation: 5713<br>- % points validated: 0.923985<br><h4>Robust resection of view 815469857: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0820.JPG<br>- Threshold (error max): 4.04678<br>- Resection status: OK<br>- # points used for Resection: 1279<br>- # points validated by robust estimation: 1201<br>- % points validated: 0.939015<br><h4>Robust resection of view 2068068660: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0784.JPG<br>- Threshold (error max): 3.77787<br>- Resection status: OK<br>- # points used for Resection: 1720<br>- # points validated by robust estimation: 1538<br>- % points validated: 0.894186<br><h4>Robust resection of view 417699466: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0333.JPG<br>- Threshold (error max): 5.78411<br>- Resection status: OK<br>- # points used for Resection: 1682<br>- # points validated by robust estimation: 1536<br>- % points validated: 0.913199<br><h4>Robust resection of view 865766243: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0332.JPG<br>- Threshold (error max): 5.99469<br>- Resection status: OK<br>- # points used for Resection: 1490<br>- # points validated by robust estimation: 1355<br>- % points validated: 0.909396<br><h4>Robust resection of view 1135818627: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0742.JPG<br>- Threshold (error max): 8.37752<br>- Resection status: OK<br>- # points used for Resection: 1968<br>- # points validated by robust estimation: 1695<br>- % points validated: 0.861281<br><h4>Robust resection of view 213516663: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0786.JPG<br>- Threshold (error max): 4.7035<br>- Resection status: OK<br>- # points used for Resection: 2714<br>- # points validated by robust estimation: 2472<br>- % points validated: 0.910833<br><h4>Robust resection of view 673194695: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0737.JPG<br>- Threshold (error max): 4.15311<br>- Resection status: OK<br>- # points used for Resection: 3257<br>- # points validated by robust estimation: 2790<br>- % points validated: 0.856616<br><h4>Robust resection of view 2137133403: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0339.JPG<br>- Threshold (error max): 3.53949<br>- Resection status: OK<br>- # points used for Resection: 3130<br>- # points validated by robust estimation: 2933<br>- % points validated: 0.937061<br><h4>Robust resection of view 1364122678: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0735.JPG<br>- Threshold (error max): 3.51324<br>- Resection status: OK<br>- # points used for Resection: 3575<br>- # points validated by robust estimation: 3084<br>- % points validated: 0.862657<br><h4>Robust resection of view 483446796: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0340.JPG<br>- Threshold (error max): 3.31564<br>- Resection status: OK<br>- # points used for Resection: 3303<br>- # points validated by robust estimation: 3067<br>- % points validated: 0.92855<br><h4>Robust resection of view 1483316567: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0733.JPG<br>- Threshold (error max): 3.12209<br>- Resection status: OK<br>- # points used for Resection: 3801<br>- # points validated by robust estimation: 3185<br>- % points validated: 0.837937<br><h4>Robust resection of view 781179116: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0335.JPG<br>- Threshold (error max): 5.80988<br>- Resection status: OK<br>- # points used for Resection: 2170<br>- # points validated by robust estimation: 2026<br>- % points validated: 0.933641<br><h4>Robust resection of view 250258497: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0334.JPG<br>- Threshold (error max): 5.77061<br>- Resection status: OK<br>- # points used for Resection: 2057<br>- # points validated by robust estimation: 1890<br>- % points validated: 0.918814<br><h4>Robust resection of view 1031169143: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0739.JPG<br>- Threshold (error max): 4.70869<br>- Resection status: OK<br>- # points used for Resection: 3081<br>- # points validated by robust estimation: 2647<br>- % points validated: 0.859137<br><h4>Robust resection of view 910492244: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0734.JPG<br>- Threshold (error max): 3.43674<br>- Resection status: OK<br>- # points used for Resection: 3634<br>- # points validated by robust estimation: 3084<br>- % points validated: 0.848652<br><h4>Robust resection of view 331084671: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0331.JPG<br>- Threshold (error max): 6.65931<br>- Resection status: OK<br>- # points used for Resection: 1529<br>- # points validated by robust estimation: 1409<br>- % points validated: 0.921517<br><h4>Robust resection of view 59764677: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0479.JPG<br>- Threshold (error max): 2.84483<br>- Resection status: OK<br>- # points used for Resection: 3175<br>- # points validated by robust estimation: 3020<br>- % points validated: 0.951181<br><h4>Robust resection of view 299274757: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0475.JPG<br>- Threshold (error max): 3.88786<br>- Resection status: OK<br>- # points used for Resection: 2123<br>- # points validated by robust estimation: 1953<br>- % points validated: 0.919925<br><h4>Robust resection of view 513278433: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0375.JPG<br>- Threshold (error max): 3.19671<br>- Resection status: OK<br>- # points used for Resection: 3506<br>- # points validated by robust estimation: 3257<br>- % points validated: 0.928979<br><h4>Robust resection of view 14334442: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0336.JPG<br>- Threshold (error max): 5.34021<br>- Resection status: OK<br>- # points used for Resection: 2410<br>- # points validated by robust estimation: 2275<br>- % points validated: 0.943983<br><h4>Robust resection of view 145784893: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0804.JPG<br>- Threshold (error max): 4.44707<br>- Resection status: OK<br>- # points used for Resection: 1490<br>- # points validated by robust estimation: 1396<br>- % points validated: 0.936913<br><h4>Robust resection of view 1162774397: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0740.JPG<br>- Threshold (error max): 5.04414<br>- Resection status: OK<br>- # points used for Resection: 2852<br>- # points validated by robust estimation: 2426<br>- % points validated: 0.850631<br><h4>Robust resection of view 1473662444: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0338.JPG<br>- Threshold (error max): 3.64681<br>- Resection status: OK<br>- # points used for Resection: 2991<br>- # points validated by robust estimation: 2767<br>- % points validated: 0.925109<br><h4>Robust resection of view 1099195792: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0337.JPG<br>- Threshold (error max): 4.90969<br>- Resection status: OK<br>- # points used for Resection: 2682<br>- # points validated by robust estimation: 2509<br>- % points validated: 0.935496<br><h4>Robust resection of view 1947586115: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0514.JPG<br>- Threshold (error max): 3.13841<br>- Resection status: OK<br>- # points used for Resection: 4624<br>- # points validated by robust estimation: 4382<br>- % points validated: 0.947664<br><h4>Robust resection of view 781684560: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0732.JPG<br>- Threshold (error max): 3.87193<br>- Resection status: OK<br>- # points used for Resection: 3585<br>- # points validated by robust estimation: 3047<br>- % points validated: 0.84993<br><h4>Robust resection of view 1237078869: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0738.JPG<br>- Threshold (error max): 3.95104<br>- Resection status: OK<br>- # points used for Resection: 3142<br>- # points validated by robust estimation: 2650<br>- % points validated: 0.843412<br><h4>Robust resection of view 1989097269: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0731.JPG<br>- Threshold (error max): 3.98342<br>- Resection status: OK<br>- # points used for Resection: 3624<br>- # points validated by robust estimation: 3087<br>- % points validated: 0.851821<br><h4>Robust resection of view 687219666: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0774.JPG<br>- Threshold (error max): 3.08678<br>- Resection status: OK<br>- # points used for Resection: 3950<br>- # points validated by robust estimation: 3531<br>- % points validated: 0.893924<br><h4>Robust resection of view 642151274: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0510.JPG<br>- Threshold (error max): 3.05049<br>- Resection status: OK<br>- # points used for Resection: 4626<br>- # points validated by robust estimation: 4338<br>- % points validated: 0.937743<br><h4>Robust resection of view 205338906: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0805.JPG<br>- Threshold (error max): 3.68952<br>- Resection status: OK<br>- # points used for Resection: 2189<br>- # points validated by robust estimation: 2054<br>- % points validated: 0.938328<br><h4>Robust resection of view 906129985: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0715.JPG<br>- Threshold (error max): 10.1659<br>- Resection status: OK<br>- # points used for Resection: 2813<br>- # points validated by robust estimation: 2452<br>- % points validated: 0.871667<br><h4>Robust resection of view 1906626933: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0710.JPG<br>- Threshold (error max): 9.51811<br>- Resection status: OK<br>- # points used for Resection: 2568<br>- # points validated by robust estimation: 2215<br>- % points validated: 0.862539<br><h4>Robust resection of view 1713607317: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0772.JPG<br>- Threshold (error max): 4.91381<br>- Resection status: OK<br>- # points used for Resection: 3546<br>- # points validated by robust estimation: 3095<br>- % points validated: 0.872814<br><h4>Robust resection of view 1153157829: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0722.JPG<br>- Threshold (error max): 6.27865<br>- Resection status: OK<br>- # points used for Resection: 4239<br>- # points validated by robust estimation: 3684<br>- % points validated: 0.869073<br><h4>Robust resection of view 416239615: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0723.JPG<br>- Threshold (error max): 4.67822<br>- Resection status: OK<br>- # points used for Resection: 4405<br>- # points validated by robust estimation: 3696<br>- % points validated: 0.839047<br><h4>Robust resection of view 1637683350: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0719.JPG<br>- Threshold (error max): 9.24997<br>- Resection status: OK<br>- # points used for Resection: 3356<br>- # points validated by robust estimation: 2904<br>- % points validated: 0.865316<br><h4>Robust resection of view 231659221: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0745.JPG<br>- Threshold (error max): 5.32134<br>- Resection status: OK<br>- # points used for Resection: 3845<br>- # points validated by robust estimation: 3379<br>- % points validated: 0.878804<br><h4>Robust resection of view 1392423390: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0728.JPG<br>- Threshold (error max): 3.77997<br>- Resection status: OK<br>- # points used for Resection: 5396<br>- # points validated by robust estimation: 4620<br>- % points validated: 0.85619<br><h4>Robust resection of view 39376480: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0720.JPG<br>- Threshold (error max): 9.60265<br>- Resection status: OK<br>- # points used for Resection: 3365<br>- # points validated by robust estimation: 2996<br>- % points validated: 0.890342<br><h4>Robust resection of view 611407977: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0759.JPG<br>- Threshold (error max): 11.2913<br>- Resection status: OK<br>- # points used for Resection: 2101<br>- # points validated by robust estimation: 1831<br>- % points validated: 0.87149<br><h4>Robust resection of view 1683309252: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0729.JPG<br>- Threshold (error max): 3.57321<br>- Resection status: OK<br>- # points used for Resection: 5879<br>- # points validated by robust estimation: 5012<br>- % points validated: 0.852526<br><h4>Robust resection of view 18792241: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0330.JPG<br>- Threshold (error max): 3.58314<br>- Resection status: OK<br>- # points used for Resection: 3301<br>- # points validated by robust estimation: 3095<br>- % points validated: 0.937595<br><h4>Robust resection of view 1149858879: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0749.JPG<br>- Threshold (error max): 7.96798<br>- Resection status: OK<br>- # points used for Resection: 2791<br>- # points validated by robust estimation: 2407<br>- % points validated: 0.862415<br><h4>Robust resection of view 1630206387: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0721.JPG<br>- Threshold (error max): 6.21178<br>- Resection status: OK<br>- # points used for Resection: 3794<br>- # points validated by robust estimation: 3241<br>- % points validated: 0.854244<br><h4>Robust resection of view 193639615: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0748.JPG<br>- Threshold (error max): 7.09212<br>- Resection status: OK<br>- # points used for Resection: 2845<br>- # points validated by robust estimation: 2460<br>- % points validated: 0.864675<br><h4>Robust resection of view 334130029: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0730.JPG<br>- Threshold (error max): 3.51312<br>- Resection status: OK<br>- # points used for Resection: 5957<br>- # points validated by robust estimation: 5108<br>- % points validated: 0.857479<br><h4>Robust resection of view 389060356: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0724.JPG<br>- Threshold (error max): 5.19285<br>- Resection status: OK<br>- # points used for Resection: 4431<br>- # points validated by robust estimation: 3806<br>- % points validated: 0.858948<br><h4>Robust resection of view 1767884100: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0718.JPG<br>- Threshold (error max): 8.43858<br>- Resection status: OK<br>- # points used for Resection: 3271<br>- # points validated by robust estimation: 2780<br>- % points validated: 0.849893<br><h4>Robust resection of view 97588789: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0725.JPG<br>- Threshold (error max): 5.75555<br>- Resection status: OK<br>- # points used for Resection: 4600<br>- # points validated by robust estimation: 4028<br>- % points validated: 0.875652<br><h4>Robust resection of view 1067225864: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0760.JPG<br>- Threshold (error max): 10.8399<br>- Resection status: OK<br>- # points used for Resection: 1883<br>- # points validated by robust estimation: 1633<br>- % points validated: 0.867233<br><h4>Robust resection of view 831476207: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0758.JPG<br>- Threshold (error max): 9.14119<br>- Resection status: OK<br>- # points used for Resection: 2127<br>- # points validated by robust estimation: 1791<br>- % points validated: 0.842031<br><h4>Robust resection of view 69375208: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0746.JPG<br>- Threshold (error max): 6.12275<br>- Resection status: OK<br>- # points used for Resection: 3430<br>- # points validated by robust estimation: 3036<br>- % points validated: 0.885131<br><h4>Robust resection of view 1155604051: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0741.JPG<br>- Threshold (error max): 4.05392<br>- Resection status: OK<br>- # points used for Resection: 5227<br>- # points validated by robust estimation: 4660<br>- % points validated: 0.891525<br><h4>Robust resection of view 1725944667: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0747.JPG<br>- Threshold (error max): 7.53689<br>- Resection status: OK<br>- # points used for Resection: 3270<br>- # points validated by robust estimation: 2946<br>- % points validated: 0.900917<br><h4>Robust resection of view 1165038629: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0726.JPG<br>- Threshold (error max): 5.59583<br>- Resection status: OK<br>- # points used for Resection: 4710<br>- # points validated by robust estimation: 4161<br>- % points validated: 0.883439<br><h4>Robust resection of view 1641645600: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0727.JPG<br>- Threshold (error max): 4.41095<br>- Resection status: OK<br>- # points used for Resection: 5004<br>- # points validated by robust estimation: 4267<br>- % points validated: 0.852718<br><h4>Robust resection of view 834213862: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0773.JPG<br>- Threshold (error max): 4.34191<br>- Resection status: OK<br>- # points used for Resection: 4300<br>- # points validated by robust estimation: 3832<br>- % points validated: 0.891163<br><h4>Robust resection of view 1922261950: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0744.JPG<br>- Threshold (error max): 4.80644<br>- Resection status: OK<br>- # points used for Resection: 4060<br>- # points validated by robust estimation: 3592<br>- % points validated: 0.884729<br><h4>Robust resection of view 130077476: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0743.JPG<br>- Threshold (error max): 4.71357<br>- Resection status: OK<br>- # points used for Resection: 4478<br>- # points validated by robust estimation: 3978<br>- % points validated: 0.888343<br><h4>Robust resection of view 971254575: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0754.JPG<br>- Threshold (error max): 7.16565<br>- Resection status: OK<br>- # points used for Resection: 4526<br>- # points validated by robust estimation: 4038<br>- % points validated: 0.892179<br><h4>Robust resection of view 789683651: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0766.JPG<br>- Threshold (error max): 5.96589<br>- Resection status: OK<br>- # points used for Resection: 4557<br>- # points validated by robust estimation: 3922<br>- % points validated: 0.860654<br><h4>Robust resection of view 1247444429: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0681.JPG<br>- Threshold (error max): 5.71533<br>- Resection status: OK<br>- # points used for Resection: 4763<br>- # points validated by robust estimation: 4284<br>- % points validated: 0.899433<br><h4>Robust resection of view 731598414: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0756.JPG<br>- Threshold (error max): 6.61006<br>- Resection status: OK<br>- # points used for Resection: 4636<br>- # points validated by robust estimation: 4113<br>- % points validated: 0.887187<br><h4>Robust resection of view 1963258489: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0765.JPG<br>- Threshold (error max): 6.48428<br>- Resection status: OK<br>- # points used for Resection: 4634<br>- # points validated by robust estimation: 4029<br>- % points validated: 0.869443<br><h4>Robust resection of view 2099519694: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0771.JPG<br>- Threshold (error max): 4.35309<br>- Resection status: OK<br>- # points used for Resection: 4998<br>- # points validated by robust estimation: 4364<br>- % points validated: 0.873149<br><h4>Robust resection of view 680392686: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0768.JPG<br>- Threshold (error max): 5.5435<br>- Resection status: OK<br>- # points used for Resection: 4829<br>- # points validated by robust estimation: 4097<br>- % points validated: 0.848416<br><h4>Robust resection of view 473801677: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0755.JPG<br>- Threshold (error max): 6.69179<br>- Resection status: OK<br>- # points used for Resection: 4565<br>- # points validated by robust estimation: 4056<br>- % points validated: 0.888499<br><h4>Robust resection of view 443745987: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0672.JPG<br>- Threshold (error max): 3.15378<br>- Resection status: OK<br>- # points used for Resection: 6171<br>- # points validated by robust estimation: 5484<br>- % points validated: 0.888673<br><h4>Robust resection of view 473075370: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0714.JPG<br>- Threshold (error max): 4.10988<br>- Resection status: OK<br>- # points used for Resection: 6895<br>- # points validated by robust estimation: 6098<br>- % points validated: 0.884409<br><h4>Robust resection of view 814970774: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0763.JPG<br>- Threshold (error max): 6.52597<br>- Resection status: OK<br>- # points used for Resection: 4656<br>- # points validated by robust estimation: 4096<br>- % points validated: 0.879725<br><h4>Robust resection of view 1089965149: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0668.JPG<br>- Threshold (error max): 3.2523<br>- Resection status: OK<br>- # points used for Resection: 6335<br>- # points validated by robust estimation: 5725<br>- % points validated: 0.90371<br><h4>Robust resection of view 323017127: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0769.JPG<br>- Threshold (error max): 5.37342<br>- Resection status: OK<br>- # points used for Resection: 4354<br>- # points validated by robust estimation: 3640<br>- % points validated: 0.836013<br><h4>Robust resection of view 1532180384: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0767.JPG<br>- Threshold (error max): 5.50573<br>- Resection status: OK<br>- # points used for Resection: 4739<br>- # points validated by robust estimation: 3990<br>- % points validated: 0.84195<br><h4>Robust resection of view 1599100107: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0762.JPG<br>- Threshold (error max): 5.59973<br>- Resection status: OK<br>- # points used for Resection: 4850<br>- # points validated by robust estimation: 4205<br>- % points validated: 0.86701<br><h4>Robust resection of view 87904418: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0709.JPG<br>- Threshold (error max): 5.51683<br>- Resection status: OK<br>- # points used for Resection: 5983<br>- # points validated by robust estimation: 5406<br>- % points validated: 0.90356<br><h4>Robust resection of view 392537825: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0711.JPG<br>- Threshold (error max): 4.90089<br>- Resection status: OK<br>- # points used for Resection: 6391<br>- # points validated by robust estimation: 5719<br>- % points validated: 0.894852<br><h4>Robust resection of view 72723925: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0708.JPG<br>- Threshold (error max): 4.82259<br>- Resection status: OK<br>- # points used for Resection: 5701<br>- # points validated by robust estimation: 5026<br>- % points validated: 0.8816<br><h4>Robust resection of view 883989216: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0757.JPG<br>- Threshold (error max): 6.49749<br>- Resection status: OK<br>- # points used for Resection: 4550<br>- # points validated by robust estimation: 4081<br>- % points validated: 0.896923<br><h4>Robust resection of view 783389317: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0750.JPG<br>- Threshold (error max): 4.22086<br>- Resection status: OK<br>- # points used for Resection: 5892<br>- # points validated by robust estimation: 5157<br>- % points validated: 0.875255<br><h4>Robust resection of view 1151379447: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0761.JPG<br>- Threshold (error max): 6.91794<br>- Resection status: OK<br>- # points used for Resection: 4929<br>- # points validated by robust estimation: 4494<br>- % points validated: 0.911747<br><h4>Robust resection of view 489598815: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0753.JPG<br>- Threshold (error max): 7.10828<br>- Resection status: OK<br>- # points used for Resection: 4429<br>- # points validated by robust estimation: 3938<br>- % points validated: 0.88914<br><h4>Robust resection of view 173704412: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0716.JPG<br>- Threshold (error max): 4.16575<br>- Resection status: OK<br>- # points used for Resection: 7581<br>- # points validated by robust estimation: 6779<br>- % points validated: 0.894209<br><h4>Robust resection of view 1904660661: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0770.JPG<br>- Threshold (error max): 5.50917<br>- Resection status: OK<br>- # points used for Resection: 4018<br>- # points validated by robust estimation: 3470<br>- % points validated: 0.863614<br><h4>Robust resection of view 100215847: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0713.JPG<br>- Threshold (error max): 4.5658<br>- Resection status: OK<br>- # points used for Resection: 6509<br>- # points validated by robust estimation: 5822<br>- % points validated: 0.894454<br><h4>Robust resection of view 574721844: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0764.JPG<br>- Threshold (error max): 5.80992<br>- Resection status: OK<br>- # points used for Resection: 4448<br>- # points validated by robust estimation: 3812<br>- % points validated: 0.857014<br><h4>Robust resection of view 1944075431: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0670.JPG<br>- Threshold (error max): 3.76482<br>- Resection status: OK<br>- # points used for Resection: 6202<br>- # points validated by robust estimation: 5617<br>- % points validated: 0.905676<br><h4>Robust resection of view 630885161: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0669.JPG<br>- Threshold (error max): 3.11806<br>- Resection status: OK<br>- # points used for Resection: 6423<br>- # points validated by robust estimation: 5727<br>- % points validated: 0.891639<br><h4>Robust resection of view 30301723: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0712.JPG<br>- Threshold (error max): 4.95118<br>- Resection status: OK<br>- # points used for Resection: 6213<br>- # points validated by robust estimation: 5553<br>- % points validated: 0.893771<br><h4>Robust resection of view 1781215364: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0717.JPG<br>- Threshold (error max): 3.89777<br>- Resection status: OK<br>- # points used for Resection: 7994<br>- # points validated by robust estimation: 7126<br>- % points validated: 0.891419<br><h4>Robust resection of view 1404027211: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0806.JPG<br>- Threshold (error max): 3.88098<br>- Resection status: OK<br>- # points used for Resection: 2067<br>- # points validated by robust estimation: 1903<br>- % points validated: 0.920658<br><h4>Robust resection of view 426414397: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0685.JPG<br>- Threshold (error max): 5.01499<br>- Resection status: OK<br>- # points used for Resection: 4795<br>- # points validated by robust estimation: 4350<br>- % points validated: 0.907195<br><h4>Robust resection of view 108529382: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0682.JPG<br>- Threshold (error max): 4.78872<br>- Resection status: OK<br>- # points used for Resection: 4744<br>- # points validated by robust estimation: 4280<br>- % points validated: 0.902192<br><h4>Robust resection of view 883832929: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0680.JPG<br>- Threshold (error max): 4.61072<br>- Resection status: OK<br>- # points used for Resection: 5467<br>- # points validated by robust estimation: 4902<br>- % points validated: 0.896653<br><h4>Robust resection of view 1361202384: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0652.JPG<br>- Threshold (error max): 3.89322<br>- Resection status: OK<br>- # points used for Resection: 5783<br>- # points validated by robust estimation: 5109<br>- % points validated: 0.883452<br><h4>Robust resection of view 866937189: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0677.JPG<br>- Threshold (error max): 4.3805<br>- Resection status: OK<br>- # points used for Resection: 5974<br>- # points validated by robust estimation: 5299<br>- % points validated: 0.88701<br><h4>Robust resection of view 1095592548: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0662.JPG<br>- Threshold (error max): 3.57878<br>- Resection status: OK<br>- # points used for Resection: 7320<br>- # points validated by robust estimation: 6598<br>- % points validated: 0.901366<br><h4>Robust resection of view 146943921: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0683.JPG<br>- Threshold (error max): 4.05147<br>- Resection status: OK<br>- # points used for Resection: 4736<br>- # points validated by robust estimation: 4180<br>- % points validated: 0.882601<br><h4>Robust resection of view 1758714677: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0751.JPG<br>- Threshold (error max): 4.0361<br>- Resection status: OK<br>- # points used for Resection: 6621<br>- # points validated by robust estimation: 5907<br>- % points validated: 0.892161<br><h4>Robust resection of view 1323891916: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0665.JPG<br>- Threshold (error max): 3.744<br>- Resection status: OK<br>- # points used for Resection: 7540<br>- # points validated by robust estimation: 6793<br>- % points validated: 0.900928<br><h4>Robust resection of view 82594679: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0658.JPG<br>- Threshold (error max): 3.36278<br>- Resection status: OK<br>- # points used for Resection: 7111<br>- # points validated by robust estimation: 6390<br>- % points validated: 0.898608<br><h4>Robust resection of view 1474697223: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0660.JPG<br>- Threshold (error max): 3.4092<br>- Resection status: OK<br>- # points used for Resection: 7385<br>- # points validated by robust estimation: 6680<br>- % points validated: 0.904536<br><h4>Robust resection of view 1671389878: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0675.JPG<br>- Threshold (error max): 4.26513<br>- Resection status: OK<br>- # points used for Resection: 6016<br>- # points validated by robust estimation: 5414<br>- % points validated: 0.899934<br><h4>Robust resection of view 782918893: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0684.JPG<br>- Threshold (error max): 4.64784<br>- Resection status: OK<br>- # points used for Resection: 4799<br>- # points validated by robust estimation: 4283<br>- % points validated: 0.892478<br><h4>Robust resection of view 696454213: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0673.JPG<br>- Threshold (error max): 3.16077<br>- Resection status: OK<br>- # points used for Resection: 7290<br>- # points validated by robust estimation: 6582<br>- % points validated: 0.902881<br><h4>Robust resection of view 1141386583: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0676.JPG<br>- Threshold (error max): 4.72901<br>- Resection status: OK<br>- # points used for Resection: 6003<br>- # points validated by robust estimation: 5417<br>- % points validated: 0.902382<br><h4>Robust resection of view 574110863: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0678.JPG<br>- Threshold (error max): 4.40934<br>- Resection status: OK<br>- # points used for Resection: 5674<br>- # points validated by robust estimation: 5069<br>- % points validated: 0.893373<br><h4>Robust resection of view 1604297910: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0666.JPG<br>- Threshold (error max): 3.48574<br>- Resection status: OK<br>- # points used for Resection: 7878<br>- # points validated by robust estimation: 7160<br>- % points validated: 0.90886<br><h4>Robust resection of view 1719140016: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0663.JPG<br>- Threshold (error max): 3.6394<br>- Resection status: OK<br>- # points used for Resection: 7239<br>- # points validated by robust estimation: 6529<br>- % points validated: 0.90192<br><h4>Robust resection of view 122974971: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0671.JPG<br>- Threshold (error max): 2.59587<br>- Resection status: OK<br>- # points used for Resection: 8180<br>- # points validated by robust estimation: 7341<br>- % points validated: 0.897433<br><h4>Robust resection of view 776842787: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0651.JPG<br>- Threshold (error max): 3.8846<br>- Resection status: OK<br>- # points used for Resection: 6203<br>- # points validated by robust estimation: 5559<br>- % points validated: 0.896179<br><h4>Robust resection of view 2147194484: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0674.JPG<br>- Threshold (error max): 3.74159<br>- Resection status: OK<br>- # points used for Resection: 6634<br>- # points validated by robust estimation: 5971<br>- % points validated: 0.90006<br><h4>Robust resection of view 82451704: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0679.JPG<br>- Threshold (error max): 4.30494<br>- Resection status: OK<br>- # points used for Resection: 5374<br>- # points validated by robust estimation: 4769<br>- % points validated: 0.887421<br><h4>Robust resection of view 475811547: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0661.JPG<br>- Threshold (error max): 3.5556<br>- Resection status: OK<br>- # points used for Resection: 7189<br>- # points validated by robust estimation: 6529<br>- % points validated: 0.908193<br><h4>Robust resection of view 1320969529: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0657.JPG<br>- Threshold (error max): 3.26393<br>- Resection status: OK<br>- # points used for Resection: 6946<br>- # points validated by robust estimation: 6217<br>- % points validated: 0.895047<br><h4>Robust resection of view 857693846: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0659.JPG<br>- Threshold (error max): 3.26003<br>- Resection status: OK<br>- # points used for Resection: 7129<br>- # points validated by robust estimation: 6474<br>- % points validated: 0.908122<br><h4>Robust resection of view 131756201: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0653.JPG<br>- Threshold (error max): 3.89445<br>- Resection status: OK<br>- # points used for Resection: 6506<br>- # points validated by robust estimation: 5816<br>- % points validated: 0.893944<br><h4>Robust resection of view 1310914369: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0752.JPG<br>- Threshold (error max): 3.98948<br>- Resection status: OK<br>- # points used for Resection: 6529<br>- # points validated by robust estimation: 5821<br>- % points validated: 0.891561<br><h4>Robust resection of view 1630224850: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0664.JPG<br>- Threshold (error max): 3.86918<br>- Resection status: OK<br>- # points used for Resection: 7255<br>- # points validated by robust estimation: 6560<br>- % points validated: 0.904204<br><h4>Robust resection of view 1606387976: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0667.JPG<br>- Threshold (error max): 2.70223<br>- Resection status: OK<br>- # points used for Resection: 8496<br>- # points validated by robust estimation: 7608<br>- % points validated: 0.89548<br><h4>Robust resection of view 58782933: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0819.JPG<br>- Threshold (error max): 3.90112<br>- Resection status: OK<br>- # points used for Resection: 1147<br>- # points validated by robust estimation: 1107<br>- % points validated: 0.965126<br><h4>Robust resection of view 1255165418: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0327.JPG<br>- Threshold (error max): 5.96664<br>- Resection status: OK<br>- # points used for Resection: 1350<br>- # points validated by robust estimation: 1260<br>- % points validated: 0.933333<br><h4>Robust resection of view 777078627: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0253.JPG<br>- Threshold (error max): 6.23862<br>- Resection status: OK<br>- # points used for Resection: 1335<br>- # points validated by robust estimation: 1248<br>- % points validated: 0.934831<br><h4>Robust resection of view 66764017: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0326.JPG<br>- Threshold (error max): 5.83733<br>- Resection status: OK<br>- # points used for Resection: 1394<br>- # points validated by robust estimation: 1289<br>- % points validated: 0.924677<br><h4>Robust resection of view 2116183748: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0252.JPG<br>- Threshold (error max): 6.81401<br>- Resection status: OK<br>- # points used for Resection: 1224<br>- # points validated by robust estimation: 1152<br>- % points validated: 0.941176<br><h4>Robust resection of view 2076847160: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0474.JPG<br>- Threshold (error max): 2.94136<br>- Resection status: OK<br>- # points used for Resection: 2293<br>- # points validated by robust estimation: 2133<br>- % points validated: 0.930222<br><h4>Robust resection of view 1554509829: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0807.JPG<br>- Threshold (error max): 3.8413<br>- Resection status: OK<br>- # points used for Resection: 2290<br>- # points validated by robust estimation: 2178<br>- % points validated: 0.951092<br><h4>Robust resection of view 1356665: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0705.JPG<br>- Threshold (error max): 3.7275<br>- Resection status: OK<br>- # points used for Resection: 3566<br>- # points validated by robust estimation: 3198<br>- % points validated: 0.896803<br><h4>Robust resection of view 158480067: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0700.JPG<br>- Threshold (error max): 4.65881<br>- Resection status: OK<br>- # points used for Resection: 3598<br>- # points validated by robust estimation: 3268<br>- % points validated: 0.908282<br><h4>Robust resection of view 1286506099: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0702.JPG<br>- Threshold (error max): 3.81152<br>- Resection status: OK<br>- # points used for Resection: 3921<br>- # points validated by robust estimation: 3480<br>- % points validated: 0.887529<br><h4>Robust resection of view 1898413518: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0694.JPG<br>- Threshold (error max): 4.8402<br>- Resection status: OK<br>- # points used for Resection: 4164<br>- # points validated by robust estimation: 3772<br>- % points validated: 0.90586<br><h4>Robust resection of view 1478463501: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0251.JPG<br>- Threshold (error max): 7.1894<br>- Resection status: OK<br>- # points used for Resection: 1281<br>- # points validated by robust estimation: 1206<br>- % points validated: 0.941452<br><h4>Robust resection of view 1964219096: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0692.JPG<br>- Threshold (error max): 4.35685<br>- Resection status: OK<br>- # points used for Resection: 4632<br>- # points validated by robust estimation: 4188<br>- % points validated: 0.904145<br><h4>Robust resection of view 801971034: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0650.JPG<br>- Threshold (error max): 4.7209<br>- Resection status: OK<br>- # points used for Resection: 4207<br>- # points validated by robust estimation: 3852<br>- % points validated: 0.915617<br><h4>Robust resection of view 624672307: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0696.JPG<br>- Threshold (error max): 5.22133<br>- Resection status: OK<br>- # points used for Resection: 3811<br>- # points validated by robust estimation: 3482<br>- % points validated: 0.913671<br><h4>Robust resection of view 1920767668: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0703.JPG<br>- Threshold (error max): 4.65682<br>- Resection status: OK<br>- # points used for Resection: 3885<br>- # points validated by robust estimation: 3553<br>- % points validated: 0.914543<br><h4>Robust resection of view 1659216651: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0324.JPG<br>- Threshold (error max): 5.73276<br>- Resection status: OK<br>- # points used for Resection: 1227<br>- # points validated by robust estimation: 1122<br>- % points validated: 0.914425<br><h4>Robust resection of view 1319766434: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0323.JPG<br>- Threshold (error max): 4.65342<br>- Resection status: OK<br>- # points used for Resection: 1219<br>- # points validated by robust estimation: 1100<br>- % points validated: 0.902379<br><h4>Robust resection of view 1744073453: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0691.JPG<br>- Threshold (error max): 4.70244<br>- Resection status: OK<br>- # points used for Resection: 4802<br>- # points validated by robust estimation: 4340<br>- % points validated: 0.90379<br><h4>Robust resection of view 990023208: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0686.JPG<br>- Threshold (error max): 3.40461<br>- Resection status: OK<br>- # points used for Resection: 6235<br>- # points validated by robust estimation: 5635<br>- % points validated: 0.903769<br><h4>Robust resection of view 1930790535: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0701.JPG<br>- Threshold (error max): 4.11806<br>- Resection status: OK<br>- # points used for Resection: 3806<br>- # points validated by robust estimation: 3416<br>- % points validated: 0.89753<br><h4>Robust resection of view 2057766202: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0690.JPG<br>- Threshold (error max): 4.63853<br>- Resection status: OK<br>- # points used for Resection: 5109<br>- # points validated by robust estimation: 4654<br>- % points validated: 0.910941<br><h4>Robust resection of view 435301097: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0655.JPG<br>- Threshold (error max): 4.57595<br>- Resection status: OK<br>- # points used for Resection: 6889<br>- # points validated by robust estimation: 6323<br>- % points validated: 0.91784<br><h4>Robust resection of view 1843508872: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0693.JPG<br>- Threshold (error max): 4.32955<br>- Resection status: OK<br>- # points used for Resection: 4158<br>- # points validated by robust estimation: 3722<br>- % points validated: 0.895142<br><h4>Robust resection of view 820352144: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0704.JPG<br>- Threshold (error max): 4.10372<br>- Resection status: OK<br>- # points used for Resection: 3862<br>- # points validated by robust estimation: 3514<br>- % points validated: 0.909891<br><h4>Robust resection of view 1053101341: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0656.JPG<br>- Threshold (error max): 3.7633<br>- Resection status: OK<br>- # points used for Resection: 7514<br>- # points validated by robust estimation: 6858<br>- % points validated: 0.912696<br><h4>Robust resection of view 99257566: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0688.JPG<br>- Threshold (error max): 4.51679<br>- Resection status: OK<br>- # points used for Resection: 5436<br>- # points validated by robust estimation: 4964<br>- % points validated: 0.913171<br><h4>Robust resection of view 1486632505: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0689.JPG<br>- Threshold (error max): 4.81483<br>- Resection status: OK<br>- # points used for Resection: 5322<br>- # points validated by robust estimation: 4863<br>- % points validated: 0.913754<br><h4>Robust resection of view 86690032: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0687.JPG<br>- Threshold (error max): 4.24172<br>- Resection status: OK<br>- # points used for Resection: 5524<br>- # points validated by robust estimation: 5057<br>- % points validated: 0.91546<br><h4>Robust resection of view 498618221: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0654.JPG<br>- Threshold (error max): 4.59467<br>- Resection status: OK<br>- # points used for Resection: 6771<br>- # points validated by robust estimation: 6148<br>- % points validated: 0.90799<br><h4>Robust resection of view 1781928557: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0818.JPG<br>- Threshold (error max): 3.25629<br>- Resection status: OK<br>- # points used for Resection: 1562<br>- # points validated by robust estimation: 1480<br>- % points validated: 0.947503<br><h4>Robust resection of view 2071381328: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0266.JPG<br>- Threshold (error max): 4.85967<br>- Resection status: OK<br>- # points used for Resection: 2202<br>- # points validated by robust estimation: 2036<br>- % points validated: 0.924614<br><h4>Robust resection of view 940589044: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0274.JPG<br>- Threshold (error max): 3.8347<br>- Resection status: OK<br>- # points used for Resection: 2203<br>- # points validated by robust estimation: 2027<br>- % points validated: 0.920109<br><h4>Robust resection of view 1555704645: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0272.JPG<br>- Threshold (error max): 4.26508<br>- Resection status: OK<br>- # points used for Resection: 2411<br>- # points validated by robust estimation: 2249<br>- % points validated: 0.932808<br><h4>Robust resection of view 386326040: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0265.JPG<br>- Threshold (error max): 5.07523<br>- Resection status: OK<br>- # points used for Resection: 1900<br>- # points validated by robust estimation: 1740<br>- % points validated: 0.915789<br><h4>Robust resection of view 422313392: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0329.JPG<br>- Threshold (error max): 4.97494<br>- Resection status: OK<br>- # points used for Resection: 2097<br>- # points validated by robust estimation: 1970<br>- % points validated: 0.939437<br><h4>Robust resection of view 732698579: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0276.JPG<br>- Threshold (error max): 3.95947<br>- Resection status: OK<br>- # points used for Resection: 2174<br>- # points validated by robust estimation: 1993<br>- % points validated: 0.916743<br><h4>Robust resection of view 1421754571: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0270.JPG<br>- Threshold (error max): 3.58013<br>- Resection status: OK<br>- # points used for Resection: 2549<br>- # points validated by robust estimation: 2310<br>- % points validated: 0.906238<br><h4>Robust resection of view 671916776: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0373.JPG<br>- Threshold (error max): 2.98094<br>- Resection status: OK<br>- # points used for Resection: 3266<br>- # points validated by robust estimation: 2980<br>- % points validated: 0.912431<br><h4>Robust resection of view 866373242: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0268.JPG<br>- Threshold (error max): 4.80866<br>- Resection status: OK<br>- # points used for Resection: 2467<br>- # points validated by robust estimation: 2313<br>- % points validated: 0.937576<br><h4>Robust resection of view 1934283381: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0808.JPG<br>- Threshold (error max): 3.37001<br>- Resection status: OK<br>- # points used for Resection: 2482<br>- # points validated by robust estimation: 2304<br>- % points validated: 0.928284<br><h4>Robust resection of view 283803171: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0267.JPG<br>- Threshold (error max): 4.85715<br>- Resection status: OK<br>- # points used for Resection: 2318<br>- # points validated by robust estimation: 2160<br>- % points validated: 0.931838<br><h4>Robust resection of view 1664662040: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0325.JPG<br>- Threshold (error max): 3.09306<br>- Resection status: OK<br>- # points used for Resection: 3261<br>- # points validated by robust estimation: 3032<br>- % points validated: 0.929776<br><h4>Robust resection of view 742757705: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0263.JPG<br>- Threshold (error max): 5.61336<br>- Resection status: OK<br>- # points used for Resection: 1713<br>- # points validated by robust estimation: 1575<br>- % points validated: 0.91944<br><h4>Robust resection of view 48787144: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0269.JPG<br>- Threshold (error max): 3.6933<br>- Resection status: OK<br>- # points used for Resection: 2291<br>- # points validated by robust estimation: 2083<br>- % points validated: 0.90921<br><h4>Robust resection of view 1832739259: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0264.JPG<br>- Threshold (error max): 5.3651<br>- Resection status: OK<br>- # points used for Resection: 1863<br>- # points validated by robust estimation: 1710<br>- % points validated: 0.917874<br><h4>Robust resection of view 1653365142: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0261.JPG<br>- Threshold (error max): 6.35562<br>- Resection status: OK<br>- # points used for Resection: 1564<br>- # points validated by robust estimation: 1464<br>- % points validated: 0.936061<br><h4>Robust resection of view 1795532944: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0321.JPG<br>- Threshold (error max): 3.76809<br>- Resection status: OK<br>- # points used for Resection: 2016<br>- # points validated by robust estimation: 1862<br>- % points validated: 0.923611<br><h4>Robust resection of view 1190487589: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0271.JPG<br>- Threshold (error max): 3.54826<br>- Resection status: OK<br>- # points used for Resection: 2309<br>- # points validated by robust estimation: 2094<br>- % points validated: 0.906886<br><h4>Robust resection of view 762441978: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0275.JPG<br>- Threshold (error max): 3.82704<br>- Resection status: OK<br>- # points used for Resection: 2268<br>- # points validated by robust estimation: 2084<br>- % points validated: 0.918871<br><h4>Robust resection of view 1986789234: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0322.JPG<br>- Threshold (error max): 3.51532<br>- Resection status: OK<br>- # points used for Resection: 2262<br>- # points validated by robust estimation: 2085<br>- % points validated: 0.921751<br><h4>Robust resection of view 1360586371: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0698.JPG<br>- Threshold (error max): 3.34491<br>- Resection status: OK<br>- # points used for Resection: 5919<br>- # points validated by robust estimation: 5439<br>- % points validated: 0.918905<br><h4>Robust resection of view 183939005: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0697.JPG<br>- Threshold (error max): 3.86276<br>- Resection status: OK<br>- # points used for Resection: 5436<br>- # points validated by robust estimation: 5013<br>- % points validated: 0.922185<br><h4>Robust resection of view 2005950804: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0695.JPG<br>- Threshold (error max): 3.3488<br>- Resection status: OK<br>- # points used for Resection: 5512<br>- # points validated by robust estimation: 5002<br>- % points validated: 0.907475<br><h4>Robust resection of view 488406365: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0706.JPG<br>- Threshold (error max): 2.99889<br>- Resection status: OK<br>- # points used for Resection: 6451<br>- # points validated by robust estimation: 5929<br>- % points validated: 0.919082<br><h4>Robust resection of view 1623928541: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0320.JPG<br>- Threshold (error max): 4.27121<br>- Resection status: OK<br>- # points used for Resection: 1997<br>- # points validated by robust estimation: 1869<br>- % points validated: 0.935904<br><h4>Robust resection of view 2007584948: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0319.JPG<br>- Threshold (error max): 3.87661<br>- Resection status: OK<br>- # points used for Resection: 1760<br>- # points validated by robust estimation: 1615<br>- % points validated: 0.917614<br><h4>Robust resection of view 977383635: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0328.JPG<br>- Threshold (error max): 4.05553<br>- Resection status: OK<br>- # points used for Resection: 2675<br>- # points validated by robust estimation: 2494<br>- % points validated: 0.932336<br><h4>Robust resection of view 231457239: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0699.JPG<br>- Threshold (error max): 3.40557<br>- Resection status: OK<br>- # points used for Resection: 5892<br>- # points validated by robust estimation: 5430<br>- % points validated: 0.921589<br><h4>Robust resection of view 814035986: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0707.JPG<br>- Threshold (error max): 3.48862<br>- Resection status: OK<br>- # points used for Resection: 5980<br>- # points validated by robust estimation: 5514<br>- % points validated: 0.922074<br><h4>Robust resection of view 1951554444: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0286.JPG<br>- Threshold (error max): 8.36001<br>- Resection status: OK<br>- # points used for Resection: 961<br>- # points validated by robust estimation: 881<br>- % points validated: 0.916753<br><h4>Robust resection of view 1391469351: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0285.JPG<br>- Threshold (error max): 8.59095<br>- Resection status: OK<br>- # points used for Resection: 1006<br>- # points validated by robust estimation: 925<br>- % points validated: 0.919483<br><h4>Robust resection of view 1322949478: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0313.JPG<br>- Threshold (error max): 5.13705<br>- Resection status: OK<br>- # points used for Resection: 1617<br>- # points validated by robust estimation: 1442<br>- % points validated: 0.891775<br><h4>Robust resection of view 1764026631: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0314.JPG<br>- Threshold (error max): 5.39464<br>- Resection status: OK<br>- # points used for Resection: 1757<br>- # points validated by robust estimation: 1606<br>- % points validated: 0.914058<br><h4>Robust resection of view 1533111465: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0312.JPG<br>- Threshold (error max): 5.52269<br>- Resection status: OK<br>- # points used for Resection: 1629<br>- # points validated by robust estimation: 1479<br>- % points validated: 0.907919<br><h4>Robust resection of view 1202431853: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0280.JPG<br>- Threshold (error max): 7.10628<br>- Resection status: OK<br>- # points used for Resection: 1791<br>- # points validated by robust estimation: 1649<br>- % points validated: 0.920715<br><h4>Robust resection of view 1875683001: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0255.JPG<br>- Threshold (error max): 5.16117<br>- Resection status: OK<br>- # points used for Resection: 2123<br>- # points validated by robust estimation: 1953<br>- % points validated: 0.919925<br><h4>Robust resection of view 290761342: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0311.JPG<br>- Threshold (error max): 5.08007<br>- Resection status: OK<br>- # points used for Resection: 1491<br>- # points validated by robust estimation: 1345<br>- % points validated: 0.902079<br><h4>Robust resection of view 592850082: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0282.JPG<br>- Threshold (error max): 8.50837<br>- Resection status: OK<br>- # points used for Resection: 1147<br>- # points validated by robust estimation: 1051<br>- % points validated: 0.916303<br><h4>Robust resection of view 1859983605: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0279.JPG<br>- Threshold (error max): 5.97628<br>- Resection status: OK<br>- # points used for Resection: 2504<br>- # points validated by robust estimation: 2326<br>- % points validated: 0.928914<br><h4>Robust resection of view 849451297: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0281.JPG<br>- Threshold (error max): 7.80558<br>- Resection status: OK<br>- # points used for Resection: 1404<br>- # points validated by robust estimation: 1280<br>- % points validated: 0.911681<br><h4>Robust resection of view 1295471166: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0317.JPG<br>- Threshold (error max): 3.38441<br>- Resection status: OK<br>- # points used for Resection: 2882<br>- # points validated by robust estimation: 2648<br>- % points validated: 0.918806<br><h4>Robust resection of view 1234392597: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0809.JPG<br>- Threshold (error max): 4.56945<br>- Resection status: OK<br>- # points used for Resection: 1980<br>- # points validated by robust estimation: 1859<br>- % points validated: 0.938889<br><h4>Robust resection of view 899155273: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0316.JPG<br>- Threshold (error max): 4.17058<br>- Resection status: OK<br>- # points used for Resection: 2159<br>- # points validated by robust estimation: 1943<br>- % points validated: 0.899954<br><h4>Robust resection of view 422607483: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0256.JPG<br>- Threshold (error max): 5.4554<br>- Resection status: OK<br>- # points used for Resection: 2096<br>- # points validated by robust estimation: 1925<br>- % points validated: 0.918416<br><h4>Robust resection of view 595099981: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0258.JPG<br>- Threshold (error max): 4.0551<br>- Resection status: OK<br>- # points used for Resection: 2784<br>- # points validated by robust estimation: 2499<br>- % points validated: 0.897629<br><h4>Robust resection of view 909813417: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0840.JPG<br>- Threshold (error max): 4.08848<br>- Resection status: OK<br>- # points used for Resection: 3182<br>- # points validated by robust estimation: 2914<br>- % points validated: 0.915776<br><h4>Robust resection of view 552628704: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0283.JPG<br>- Threshold (error max): 8.8778<br>- Resection status: OK<br>- # points used for Resection: 1027<br>- # points validated by robust estimation: 948<br>- % points validated: 0.923077<br><h4>Robust resection of view 1418220163: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0817.JPG<br>- Threshold (error max): 2.70812<br>- Resection status: OK<br>- # points used for Resection: 2119<br>- # points validated by robust estimation: 1991<br>- % points validated: 0.939594<br><h4>Robust resection of view 1859291064: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0374.JPG<br>- Threshold (error max): 2.63307<br>- Resection status: OK<br>- # points used for Resection: 3739<br>- # points validated by robust estimation: 3468<br>- % points validated: 0.927521<br><h4>Robust resection of view 1119683610: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0262.JPG<br>- Threshold (error max): 2.4638<br>- Resection status: OK<br>- # points used for Resection: 5025<br>- # points validated by robust estimation: 4668<br>- % points validated: 0.928955<br><h4>Robust resection of view 1774001158: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0257.JPG<br>- Threshold (error max): 5.42968<br>- Resection status: OK<br>- # points used for Resection: 2428<br>- # points validated by robust estimation: 2231<br>- % points validated: 0.918863<br><h4>Robust resection of view 1903158678: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0254.JPG<br>- Threshold (error max): 3.58895<br>- Resection status: OK<br>- # points used for Resection: 3300<br>- # points validated by robust estimation: 3082<br>- % points validated: 0.933939<br><h4>Robust resection of view 922672187: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0315.JPG<br>- Threshold (error max): 5.14799<br>- Resection status: OK<br>- # points used for Resection: 2074<br>- # points validated by robust estimation: 1919<br>- % points validated: 0.925265<br><h4>Robust resection of view 578806579: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0284.JPG<br>- Threshold (error max): 9.12403<br>- Resection status: OK<br>- # points used for Resection: 1046<br>- # points validated by robust estimation: 967<br>- % points validated: 0.924474<br><h4>Robust resection of view 1013515544: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0259.JPG<br>- Threshold (error max): 4.12138<br>- Resection status: OK<br>- # points used for Resection: 3475<br>- # points validated by robust estimation: 3242<br>- % points validated: 0.93295<br><h4>Robust resection of view 956009515: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0278.JPG<br>- Threshold (error max): 4.67431<br>- Resection status: OK<br>- # points used for Resection: 3318<br>- # points validated by robust estimation: 3061<br>- % points validated: 0.922544<br><h4>Robust resection of view 330329339: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0273.JPG<br>- Threshold (error max): 2.38147<br>- Resection status: OK<br>- # points used for Resection: 6364<br>- # points validated by robust estimation: 5937<br>- % points validated: 0.932904<br><h4>Robust resection of view 514178333: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0277.JPG<br>- Threshold (error max): 3.80569<br>- Resection status: OK<br>- # points used for Resection: 4126<br>- # points validated by robust estimation: 3871<br>- % points validated: 0.938197<br><h4>Robust resection of view 1918120670: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0260.JPG<br>- Threshold (error max): 3.11929<br>- Resection status: OK<br>- # points used for Resection: 3952<br>- # points validated by robust estimation: 3638<br>- % points validated: 0.920547<br><h4>Robust resection of view 1880106626: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0815.JPG<br>- Threshold (error max): 4.64836<br>- Resection status: OK<br>- # points used for Resection: 808<br>- # points validated by robust estimation: 753<br>- % points validated: 0.931931<br><h4>Robust resection of view 1477142524: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0305.JPG<br>- Threshold (error max): 4.29889<br>- Resection status: OK<br>- # points used for Resection: 1493<br>- # points validated by robust estimation: 1318<br>- % points validated: 0.882786<br><h4>Robust resection of view 593663889: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0295.JPG<br>- Threshold (error max): 6.4217<br>- Resection status: OK<br>- # points used for Resection: 1683<br>- # points validated by robust estimation: 1552<br>- % points validated: 0.922163<br><h4>Robust resection of view 283449493: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0298.JPG<br>- Threshold (error max): 5.7976<br>- Resection status: OK<br>- # points used for Resection: 1282<br>- # points validated by robust estimation: 1185<br>- % points validated: 0.924337<br><h4>Robust resection of view 858206130: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0307.JPG<br>- Threshold (error max): 5.0259<br>- Resection status: OK<br>- # points used for Resection: 1761<br>- # points validated by robust estimation: 1608<br>- % points validated: 0.913118<br><h4>Robust resection of view 332926800: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0306.JPG<br>- Threshold (error max): 4.68811<br>- Resection status: OK<br>- # points used for Resection: 1706<br>- # points validated by robust estimation: 1543<br>- % points validated: 0.904455<br><h4>Robust resection of view 520392566: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0360.JPG<br>- Threshold (error max): 5.3046<br>- Resection status: OK<br>- # points used for Resection: 2281<br>- # points validated by robust estimation: 2106<br>- % points validated: 0.923279<br><h4>Robust resection of view 1937017393: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0308.JPG<br>- Threshold (error max): 4.44625<br>- Resection status: OK<br>- # points used for Resection: 1968<br>- # points validated by robust estimation: 1819<br>- % points validated: 0.924289<br><h4>Robust resection of view 1628065876: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0369.JPG<br>- Threshold (error max): 4.08895<br>- Resection status: OK<br>- # points used for Resection: 2632<br>- # points validated by robust estimation: 2397<br>- % points validated: 0.910714<br><h4>Robust resection of view 1395220795: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0288.JPG<br>- Threshold (error max): 4.3778<br>- Resection status: OK<br>- # points used for Resection: 2932<br>- # points validated by robust estimation: 2715<br>- % points validated: 0.925989<br><h4>Robust resection of view 1604747241: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0296.JPG<br>- Threshold (error max): 6.57372<br>- Resection status: OK<br>- # points used for Resection: 1606<br>- # points validated by robust estimation: 1496<br>- % points validated: 0.931507<br><h4>Robust resection of view 1932393189: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0310.JPG<br>- Threshold (error max): 4.21139<br>- Resection status: OK<br>- # points used for Resection: 2266<br>- # points validated by robust estimation: 2092<br>- % points validated: 0.923213<br><h4>Robust resection of view 1513360691: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0371.JPG<br>- Threshold (error max): 3.56114<br>- Resection status: OK<br>- # points used for Resection: 3183<br>- # points validated by robust estimation: 2970<br>- % points validated: 0.933082<br><h4>Robust resection of view 673712604: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0290.JPG<br>- Threshold (error max): 4.91479<br>- Resection status: OK<br>- # points used for Resection: 2458<br>- # points validated by robust estimation: 2235<br>- % points validated: 0.909276<br><h4>Robust resection of view 1616261078: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0372.JPG<br>- Threshold (error max): 2.93091<br>- Resection status: OK<br>- # points used for Resection: 3468<br>- # points validated by robust estimation: 3223<br>- % points validated: 0.929354<br><h4>Robust resection of view 48156380: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0287.JPG<br>- Threshold (error max): 3.14844<br>- Resection status: OK<br>- # points used for Resection: 3486<br>- # points validated by robust estimation: 3247<br>- % points validated: 0.93144<br><h4>Robust resection of view 1478788215: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0294.JPG<br>- Threshold (error max): 6.02617<br>- Resection status: OK<br>- # points used for Resection: 1790<br>- # points validated by robust estimation: 1656<br>- % points validated: 0.92514<br><h4>Robust resection of view 1482579014: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0359.JPG<br>- Threshold (error max): 5.0661<br>- Resection status: OK<br>- # points used for Resection: 2256<br>- # points validated by robust estimation: 2109<br>- % points validated: 0.93484<br><h4>Robust resection of view 2094005693: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0297.JPG<br>- Threshold (error max): 5.71521<br>- Resection status: OK<br>- # points used for Resection: 1500<br>- # points validated by robust estimation: 1371<br>- % points validated: 0.914<br><h4>Robust resection of view 1607668547: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0358.JPG<br>- Threshold (error max): 3.95753<br>- Resection status: OK<br>- # points used for Resection: 2468<br>- # points validated by robust estimation: 2270<br>- % points validated: 0.919773<br><h4>Robust resection of view 345599656: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0361.JPG<br>- Threshold (error max): 5.49567<br>- Resection status: OK<br>- # points used for Resection: 1891<br>- # points validated by robust estimation: 1751<br>- % points validated: 0.925965<br><h4>Robust resection of view 1580332760: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0291.JPG<br>- Threshold (error max): 5.02368<br>- Resection status: OK<br>- # points used for Resection: 2430<br>- # points validated by robust estimation: 2207<br>- % points validated: 0.90823<br><h4>Robust resection of view 1842310595: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0422.JPG<br>- Threshold (error max): 7.47513<br>- Resection status: OK<br>- # points used for Resection: 409<br>- # points validated by robust estimation: 393<br>- % points validated: 0.96088<br><h4>Robust resection of view 2070316793: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0304.JPG<br>- Threshold (error max): 4.3827<br>- Resection status: OK<br>- # points used for Resection: 1425<br>- # points validated by robust estimation: 1256<br>- % points validated: 0.881404<br><h4>Robust resection of view 567541532: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0816.JPG<br>- Threshold (error max): 3.99372<br>- Resection status: OK<br>- # points used for Resection: 1673<br>- # points validated by robust estimation: 1588<br>- % points validated: 0.949193<br><h4>Robust resection of view 1784843724: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0293.JPG<br>- Threshold (error max): 6.14082<br>- Resection status: OK<br>- # points used for Resection: 2184<br>- # points validated by robust estimation: 2028<br>- % points validated: 0.928571<br><h4>Robust resection of view 571093848: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0309.JPG<br>- Threshold (error max): 3.6468<br>- Resection status: OK<br>- # points used for Resection: 2112<br>- # points validated by robust estimation: 1898<br>- % points validated: 0.898674<br><h4>Robust resection of view 245085702: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0289.JPG<br>- Threshold (error max): 4.63459<br>- Resection status: OK<br>- # points used for Resection: 2827<br>- # points validated by robust estimation: 2608<br>- % points validated: 0.922533<br><h4>Robust resection of view 1038899084: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0292.JPG<br>- Threshold (error max): 5.92932<br>- Resection status: OK<br>- # points used for Resection: 2301<br>- # points validated by robust estimation: 2127<br>- % points validated: 0.924381<br><h4>Robust resection of view 1505003569: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0370.JPG<br>- Threshold (error max): 4.67673<br>- Resection status: OK<br>- # points used for Resection: 2643<br>- # points validated by robust estimation: 2443<br>- % points validated: 0.924328<br><h4>Robust resection of view 1880869277: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0424.JPG<br>- Threshold (error max): 5.18104<br>- Resection status: OK<br>- # points used for Resection: 342<br>- # points validated by robust estimation: 328<br>- % points validated: 0.959064<br><h4>Robust resection of view 369368584: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0477.JPG<br>- Threshold (error max): 5.0746<br>- Resection status: OK<br>- # points used for Resection: 658<br>- # points validated by robust estimation: 617<br>- % points validated: 0.93769<br><h4>Robust resection of view 856066826: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0478.JPG<br>- Threshold (error max): 4.2924<br>- Resection status: OK<br>- # points used for Resection: 1138<br>- # points validated by robust estimation: 1081<br>- % points validated: 0.949912<br><h4>Robust resection of view 990088107: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0423.JPG<br>- Threshold (error max): 5.95589<br>- Resection status: OK<br>- # points used for Resection: 308<br>- # points validated by robust estimation: 297<br>- % points validated: 0.964286<br><h4>Robust resection of view 216533668: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0813.JPG<br>- Threshold (error max): 4.07357<br>- Resection status: OK<br>- # points used for Resection: 1115<br>- # points validated by robust estimation: 1044<br>- % points validated: 0.936323<br><h4>Robust resection of view 257943469: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0810.JPG<br>- Threshold (error max): 4.05923<br>- Resection status: OK<br>- # points used for Resection: 1028<br>- # points validated by robust estimation: 960<br>- % points validated: 0.933852<br><h4>Robust resection of view 1954312650: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0812.JPG<br>- Threshold (error max): 4.94226<br>- Resection status: OK<br>- # points used for Resection: 688<br>- # points validated by robust estimation: 641<br>- % points validated: 0.931686<br><h4>Robust resection of view 1436893729: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0300.JPG<br>- Threshold (error max): 3.91323<br>- Resection status: OK<br>- # points used for Resection: 1800<br>- # points validated by robust estimation: 1641<br>- % points validated: 0.911667<br><h4>Robust resection of view 1739405494: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0299.JPG<br>- Threshold (error max): 3.44601<br>- Resection status: OK<br>- # points used for Resection: 2004<br>- # points validated by robust estimation: 1831<br>- % points validated: 0.913673<br><h4>Robust resection of view 169403460: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0842.JPG<br>- Threshold (error max): 5.31065<br>- Resection status: OK<br>- # points used for Resection: 1648<br>- # points validated by robust estimation: 1531<br>- % points validated: 0.929005<br><h4>Robust resection of view 1400001712: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0362.JPG<br>- Threshold (error max): 3.91813<br>- Resection status: OK<br>- # points used for Resection: 2351<br>- # points validated by robust estimation: 2194<br>- % points validated: 0.93322<br><h4>Robust resection of view 10979576: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0303.JPG<br>- Threshold (error max): 4.19103<br>- Resection status: OK<br>- # points used for Resection: 1744<br>- # points validated by robust estimation: 1605<br>- % points validated: 0.920298<br><h4>Robust resection of view 1508453319: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0364.JPG<br>- Threshold (error max): 3.58095<br>- Resection status: OK<br>- # points used for Resection: 2539<br>- # points validated by robust estimation: 2314<br>- % points validated: 0.911382<br><h4>Robust resection of view 222117359: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0841.JPG<br>- Threshold (error max): 3.41463<br>- Resection status: OK<br>- # points used for Resection: 2855<br>- # points validated by robust estimation: 2581<br>- % points validated: 0.904028<br><h4>Robust resection of view 913075420: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0367.JPG<br>- Threshold (error max): 3.52248<br>- Resection status: OK<br>- # points used for Resection: 2792<br>- # points validated by robust estimation: 2562<br>- % points validated: 0.917622<br><h4>Robust resection of view 191533084: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0814.JPG<br>- Threshold (error max): 3.15157<br>- Resection status: OK<br>- # points used for Resection: 1770<br>- # points validated by robust estimation: 1654<br>- % points validated: 0.934463<br><h4>Robust resection of view 775762689: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0363.JPG<br>- Threshold (error max): 3.79683<br>- Resection status: OK<br>- # points used for Resection: 2525<br>- # points validated by robust estimation: 2328<br>- % points validated: 0.92198<br><h4>Robust resection of view 1097695325: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0301.JPG<br>- Threshold (error max): 4.85008<br>- Resection status: OK<br>- # points used for Resection: 1786<br>- # points validated by robust estimation: 1641<br>- % points validated: 0.918813<br><h4>Robust resection of view 266335939: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0302.JPG<br>- Threshold (error max): 4.38795<br>- Resection status: OK<br>- # points used for Resection: 1746<br>- # points validated by robust estimation: 1598<br>- % points validated: 0.915235<br><h4>Robust resection of view 1881340292: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0365.JPG<br>- Threshold (error max): 4.16217<br>- Resection status: OK<br>- # points used for Resection: 2668<br>- # points validated by robust estimation: 2481<br>- % points validated: 0.92991<br><h4>Robust resection of view 681938810: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0368.JPG<br>- Threshold (error max): 3.73897<br>- Resection status: OK<br>- # points used for Resection: 2972<br>- # points validated by robust estimation: 2776<br>- % points validated: 0.934051<br><h4>Robust resection of view 81596902: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0366.JPG<br>- Threshold (error max): 3.36264<br>- Resection status: OK<br>- # points used for Resection: 2655<br>- # points validated by robust estimation: 2406<br>- % points validated: 0.906215<br><h4>Robust resection of view 1545596779: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 1/DJI_0476.JPG<br>- Threshold (error max): 2.93896<br>- Resection status: OK<br>- # points used for Resection: 1336<br>- # points validated by robust estimation: 1289<br>- % points validated: 0.96482<br><h4>Robust resection of view 920417022: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0811.JPG<br>- Threshold (error max): 3.80174<br>- Resection status: OK<br>- # points used for Resection: 738<br>- # points validated by robust estimation: 690<br>- % points validated: 0.934959<br><h4>Robust resection of view 831635720: <br></h4>
+
+- Image path: C:/Users/Ghost/Downloads/Photogrammetry/Flight 2/DJI_0843.JPG<br>- Threshold (error max): 3.0776<br>- Resection status: OK<br>- # points used for Resection: 1753<br>- # points validated by robust estimation: 1602<br>- % points validated: 0.913862<br><hr><h3>Structure from Motion process finished.</h3>
+Structure from Motion statistics:<br>- # input images: 471<br>- # camera calibrated: 471<br>- # poses: 471
+<br>- # landmarks: 681948<br>- elapsed time: 1404.9<br>- residual RMSE: 0.883177<h2>Histogram of reprojection-residuals</h2>
+
+<div id="3DtoImageResiduals" class="jxgbox" style="width:600px; height:300px;"></div>
+<script type="text/javascript">
+var board = JXG.JSXGraph.initBoard('3DtoImageResiduals', {boundingbox: [-10, 10, 10, -10], axis:true,showCopyright:false});
+board.suspendUpdate();
+var data0= [0.00000,0.20134,0.40268,0.60403,0.80537,1.00671,1.20805,1.40940,1.61074,1.81208,2.01342,2.21477,2.41611,2.61745,2.81879,3.02013,3.22148,3.42282,3.62416,3.82550,4.02685,4.22819,4.42953,4.63087,4.83221,5.03356,5.23490,5.43624,5.63758,5.83893,6.04027,6.24161,6.44295,6.64430,6.84564,7.04698,7.24832,7.44966,7.65101,7.85235,8.05369,8.25503,8.45638,8.65772,8.85906,9.06040,9.26174,9.46309,9.66443,9.86577,10.06711,10.26846,10.46980,10.67114,10.87248,11.07383,11.27517,11.47651,11.67785,11.87919,12.08054,12.28188,12.48322,12.68456,12.88591,13.08725,13.28859,13.48993,13.69128,13.89262,14.09396,14.29530,14.49664,14.69799,14.89933,15.10067,15.30201,15.50336,15.70470,15.90604,16.10738,16.30872,16.51007,16.71141,16.91275,17.11409,17.31544,17.51678,17.71812,17.91946,18.12081,18.32215,18.52349,18.72483,18.92617,19.12752,19.32886,19.53020,19.73154,19.93289,20.13423,20.33557,20.53691,20.73826,20.93960,21.14094,21.34228,21.54362,21.74497,21.94631,22.14765,22.34899,22.55034,22.75168,22.95302,23.15436,23.35570,23.55705,23.75839,23.95973,24.16107,24.36242,24.56376,24.76510,24.96644,25.16779,25.36913,25.57047,25.77181,25.97315,26.17450,26.37584,26.57718,26.77852,26.97987,27.18121,27.38255,27.58389,27.78523,27.98658,28.18792,28.38926,28.59060,28.79195,28.99329,29.19463,29.39597,29.59732,29.79866,30.00000,];
+var data1= [637255.00000,787542.00000,583903.00000,387130.00000,256202.00000,174009.00000,122827.00000,89780.00000,67786.00000,52377.00000,41045.00000,32828.00000,26955.00000,22452.00000,18879.00000,15911.00000,13426.00000,11654.00000,10230.00000,8834.00000,7763.00000,6789.00000,5972.00000,5243.00000,4732.00000,4330.00000,3843.00000,3363.00000,3041.00000,2584.00000,2388.00000,2091.00000,1846.00000,1621.00000,1445.00000,1189.00000,1003.00000,891.00000,740.00000,662.00000,553.00000,539.00000,432.00000,310.00000,338.00000,264.00000,216.00000,186.00000,133.00000,148.00000,115.00000,115.00000,103.00000,86.00000,58.00000,74.00000,61.00000,54.00000,42.00000,40.00000,49.00000,29.00000,24.00000,31.00000,19.00000,13.00000,23.00000,15.00000,19.00000,8.00000,13.00000,8.00000,4.00000,12.00000,7.00000,5.00000,5.00000,6.00000,5.00000,4.00000,6.00000,2.00000,5.00000,4.00000,7.00000,1.00000,2.00000,2.00000,2.00000,3.00000,4.00000,2.00000,5.00000,2.00000,2.00000,5.00000,3.00000,5.00000,1.00000,1.00000,1.00000,1.00000,1.00000,2.00000,1.00000,1.00000,0.00000,2.00000,1.00000,0.00000,1.00000,0.00000,0.00000,2.00000,1.00000,1.00000,2.00000,0.00000,1.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0.00000,1.00000,0.00000,0.00000,1.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,0.00000,];
+board.createElement('chart', [ data0,data1], {chartStyle:'line,point',labels:[ data0,data1],strokeColor:'#0000ff',highlightStrokeColor:'#0000ff'});
+board.unsuspendUpdate();
+board.setBoundingBox([-6.00000,945050.40000,36.00000,-157508.40000]);
+</script>
+
+<div id="3DtoTracksSize" class="jxgbox" style="width:600px; height:300px;"></div>
+<script type="text/javascript">
+var board = JXG.JSXGraph.initBoard('3DtoTracksSize', {boundingbox: [-10, 10, 10, -10], axis:true,showCopyright:false});
+board.suspendUpdate();
+var data0= [0.00000,1.00676,2.01351,3.02027,4.02703,5.03378,6.04054,7.04730,8.05405,9.06081,10.06757,11.07432,12.08108,13.08784,14.09459,15.10135,16.10811,17.11486,18.12162,19.12838,20.13514,21.14189,22.14865,23.15541,24.16216,25.16892,26.17568,27.18243,28.18919,29.19595,30.20270,31.20946,32.21622,33.22297,34.22973,35.23649,36.24324,37.25000,38.25676,39.26351,40.27027,41.27703,42.28378,43.29054,44.29730,45.30405,46.31081,47.31757,48.32432,49.33108,50.33784,51.34459,52.35135,53.35811,54.36486,55.37162,56.37838,57.38514,58.39189,59.39865,60.40541,61.41216,62.41892,63.42568,64.43243,65.43919,66.44595,67.45270,68.45946,69.46622,70.47297,71.47973,72.48649,73.49324,74.50000,75.50676,76.51351,77.52027,78.52703,79.53378,80.54054,81.54730,82.55405,83.56081,84.56757,85.57432,86.58108,87.58784,88.59459,89.60135,90.60811,91.61486,92.62162,93.62838,94.63514,95.64189,96.64865,97.65541,98.66216,99.66892,100.67568,101.68243,102.68919,103.69595,104.70270,105.70946,106.71622,107.72297,108.72973,109.73649,110.74324,111.75000,112.75676,113.76351,114.77027,115.77703,116.78378,117.79054,118.79730,119.80405,120.81081,121.81757,122.82432,123.83108,124.83784,125.84459,126.85135,127.85811,128.86486,129.87162,130.87838,131.88514,132.89189,133.89865,134.90541,135.91216,136.91892,137.92568,138.93243,139.93919,140.94595,141.95270,142.95946,143.96622,144.97297,145.97973,146.98649,147.99324,149.00000,];
+var data1= [0.00000,0.00000,262463.00000,136319.00000,77888.00000,49949.00000,34079.00000,24073.00000,17073.00000,12993.00000,10193.00000,8081.00000,6330.00000,5178.00000,4180.00000,3592.00000,3162.00000,2604.00000,2206.00000,1894.00000,1608.00000,1420.00000,1277.00000,1184.00000,993.00000,980.00000,824.00000,754.00000,674.00000,623.00000,547.00000,551.00000,492.00000,442.00000,423.00000,421.00000,366.00000,380.00000,317.00000,302.00000,294.00000,273.00000,240.00000,220.00000,219.00000,212.00000,210.00000,164.00000,163.00000,158.00000,142.00000,129.00000,136.00000,110.00000,127.00000,91.00000,99.00000,93.00000,95.00000,89.00000,86.00000,87.00000,84.00000,84.00000,85.00000,72.00000,59.00000,62.00000,62.00000,44.00000,61.00000,55.00000,42.00000,34.00000,56.00000,30.00000,36.00000,35.00000,31.00000,39.00000,37.00000,30.00000,34.00000,25.00000,27.00000,25.00000,31.00000,23.00000,21.00000,23.00000,27.00000,28.00000,13.00000,17.00000,15.00000,17.00000,18.00000,17.00000,16.00000,15.00000,15.00000,18.00000,15.00000,11.00000,14.00000,7.00000,16.00000,11.00000,9.00000,10.00000,15.00000,7.00000,9.00000,4.00000,7.00000,14.00000,10.00000,2.00000,4.00000,8.00000,10.00000,4.00000,4.00000,1.00000,5.00000,2.00000,2.00000,0.00000,3.00000,0.00000,0.00000,1.00000,0.00000,1.00000,1.00000,0.00000,1.00000,2.00000,0.00000,0.00000,1.00000,1.00000,0.00000,0.00000,0.00000,0.00000,0.00000,0.00000,1.00000,];
+board.createElement('chart', [ data0,data1], {chartStyle:'line,point',labels:[ data0,data1],strokeColor:'#0000ff',highlightStrokeColor:'#0000ff'});
+board.unsuspendUpdate();
+board.setBoundingBox([-29.80000,314955.60000,178.80000,-52492.60000]);
+</script>
+</html>

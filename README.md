@@ -22,8 +22,3 @@ Without GCPs, absolute accuracy cannot be established (e.g. 71 m Z RMS in Pix4D)
 - `scripts/` helpers for LAS point count, keypoint count, per-image observation stats
 - `docs/` presentation
 - `figures/` screenshots from both pipelines
-
-## Status
-- [x] Class presentation
-- [ ] CloudCompare cloud-to-cloud analysis
-- [ ] Written report (due May 5)
